@@ -1,0 +1,77 @@
+﻿Smart Food Storage - AI benchmark
+  TensorFlow: 2.16.1
+  devices: ['CPU']
+  smoke mode: False
+
+Dataset
+  root: C:\Users\Mark\Desktop\full project\ai_service\.dataset_training_compatible\train
+  layout: unsplit
+  classes: 56
+  valid images: 17550
+  corrupt skipped: 0
+  duplicates skipped: 10
+  train: 12276
+  validation: 2637
+  test: 2637
+[MODEL] Loaded cached weights from C:\Users\Mark\.keras\models\mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5 (no download).
+[mobilenet_v2] balanced class weights: min=0.36 max=4.87
+
+[mobilenet_v2] training 2,605,432 parameters (12276 train images).
+python.exe : C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: 
+UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The 
+Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+At line:2 char:463
++ ... lyContinue; & $py train.py --models mobilenet_v2 --dataset-dir .datas ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Mark\....buffer_size)`).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/3
+[mobilenet_v2] training interrupted by memory pressure (Graph execution error:
+
+Detected at node adam/Square_2 defined at (most recent call last):
+  File "C:\Users\Mark\Desktop\full project\ai_service\train.py", line 1891, in <module>
+
+  File "C:\Users\Mark\Desktop\full project\ai_service\train.py", line 1836, in main
+
+  File "C:\Users\Mark\Desktop\full project\ai_service\train.py", line 929, in train_candidate
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\utils\traceback_utils.py", line 117, in error_handler
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\trainer.py", line 399, in fit
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\trainer.py", line 241, in function
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\trainer.py", line 154, in multi_step_on_iterator
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\trainer.py", line 125, in wrapper
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\trainer.py", line 134, in one_step_on_data
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\trainer.py", line 84, in train_step
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\optimizers\base_optimizer.py", line 462, in apply_gradients
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\optimizers\base_optimizer.py", line 526, in apply
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\optimizers\base_optimizer.py", line 592, in _backend_apply_gradients
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\optimizer.py", line 120, in _backend_update_step
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\optimizer.py", line 134, in _distributed_tf_update_step
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\optimizer.py", line 131, in apply_grad_to_update_var
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\optimizers\adam.py", line 125, in update_step
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\ops\numpy.py", line 8896, in square
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\sparse.py", line 387, in sparse_wrapper
+
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\tensorflow\numpy.py", line 3526, in square
+
+OOM when allocating tensor with shape[1280,256] and type float on /job:localhost/replica:0/task:0/device:CPU:0 by allocator cpu
+	 [[{{node adam/Square_2}}]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info. This isn't available when running in Eager mode.
+ [Op:__inference_multi_step_on_iterator_9712]). Evaluating the best saved checkpoint instead.

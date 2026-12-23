@@ -1,0 +1,2783 @@
+{
+  "summary": {
+    "n": 357,
+    "failures": [
+      {
+        "path": "C:\\Users\\Mark\\Desktop\\full project\\backend\\dataset\\test\\orange\\Image_6.jpg",
+        "error": "Internal Server Error"
+      },
+      {
+        "path": "C:\\Users\\Mark\\Desktop\\full project\\backend\\dataset\\test\\orange\\Image_8.jpeg",
+        "error": "Internal Server Error"
+      }
+    ],
+    "accuracy": 0.8431,
+    "top_min": 0.237384,
+    "top_p10": 0.68178,
+    "top_p25": 0.929026,
+    "top_median": 0.999706,
+    "top_p75": 1.0,
+    "top_p90": 1.0,
+    "top_max": 1.0,
+    "margin_min": 0.031666,
+    "margin_p10": 0.4087774,
+    "margin_p25": 0.866644,
+    "margin_median": 0.999583,
+    "correct_n": 301,
+    "correct_top_p10": 0.8162,
+    "correct_top_p25": 0.985024,
+    "correct_top_median": 0.999929,
+    "correct_margin_p10": 0.649544,
+    "correct_margin_p25": 0.970048,
+    "wrong_n": 56,
+    "wrong_top_p10": 0.5286655,
+    "wrong_top_p25": 0.6334730000000001,
+    "wrong_top_median": 0.8679785,
+    "wrong_top_p75": 0.9784630000000001,
+    "wrong_margin_p25": 0.3636,
+    "wrong_margin_median": 0.7520715
+  },
+  "rows": [
+    {
+      "true": "apple",
+      "pred": "apple",
+      "top": 0.995215,
+      "margin": 0.990501,
+      "correct": true
+    },
+    {
+      "true": "apple",
+      "pred": "apple",
+      "top": 0.995215,
+      "margin": 0.990501,
+      "correct": true
+    },
+    {
+      "true": "apple",
+      "pred": "apple",
+      "top": 0.974564,
+      "margin": 0.96082,
+      "correct": true
+    },
+    {
+      "true": "apple",
+      "pred": "onion",
+      "top": 0.237384,
+      "margin": 0.053608,
+      "correct": false
+    },
+    {
+      "true": "apple",
+      "pred": "banana",
+      "top": 0.873792,
+      "margin": 0.813068,
+      "correct": false
+    },
+    {
+      "true": "apple",
+      "pred": "capsicum",
+      "top": 0.992223,
+      "margin": 0.98676,
+      "correct": false
+    },
+    {
+      "true": "apple",
+      "pred": "tomato",
+      "top": 0.988252,
+      "margin": 0.976536,
+      "correct": false
+    },
+    {
+      "true": "apple",
+      "pred": "tomato",
+      "top": 0.684072,
+      "margin": 0.36846,
+      "correct": false
+    },
+    {
+      "true": "apple",
+      "pred": "apple",
+      "top": 0.699325,
+      "margin": 0.402721,
+      "correct": true
+    },
+    {
+      "true": "apple",
+      "pred": "pear",
+      "top": 0.688222,
+      "margin": 0.409765,
+      "correct": false
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 0.995098,
+      "margin": 0.992836,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "banana",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "banana",
+      "pred": "chilli pepper",
+      "top": 0.331215,
+      "margin": 0.031666,
+      "correct": false
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.857785,
+      "margin": 0.726782,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.595333,
+      "margin": 0.232085,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.814737,
+      "margin": 0.649544,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.960694,
+      "margin": 0.932027,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.999856,
+      "margin": 0.999721,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.641942,
+      "margin": 0.471344,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.83247,
+      "margin": 0.684746,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.864063,
+      "margin": 0.786358,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "beetroot",
+      "top": 0.978254,
+      "margin": 0.956609,
+      "correct": true
+    },
+    {
+      "true": "beetroot",
+      "pred": "turnip",
+      "top": 0.633395,
+      "margin": 0.442706,
+      "correct": false
+    },
+    {
+      "true": "bell pepper",
+      "pred": "capsicum",
+      "top": 0.68178,
+      "margin": 0.3636,
+      "correct": false
+    },
+    {
+      "true": "bell pepper",
+      "pred": "capsicum",
+      "top": 0.762299,
+      "margin": 0.525806,
+      "correct": false
+    },
+    {
+      "true": "bell pepper",
+      "pred": "capsicum",
+      "top": 0.762299,
+      "margin": 0.525806,
+      "correct": false
+    },
+    {
+      "true": "bell pepper",
+      "pred": "bell pepper",
+      "top": 0.999547,
+      "margin": 0.999094,
+      "correct": true
+    },
+    {
+      "true": "bell pepper",
+      "pred": "capsicum",
+      "top": 0.949585,
+      "margin": 0.899173,
+      "correct": false
+    },
+    {
+      "true": "bell pepper",
+      "pred": "bell pepper",
+      "top": 0.728963,
+      "margin": 0.459908,
+      "correct": true
+    },
+    {
+      "true": "bell pepper",
+      "pred": "bell pepper",
+      "top": 0.978084,
+      "margin": 0.964365,
+      "correct": true
+    },
+    {
+      "true": "bell pepper",
+      "pred": "capsicum",
+      "top": 0.976276,
+      "margin": 0.962411,
+      "correct": false
+    },
+    {
+      "true": "bell pepper",
+      "pred": "bell pepper",
+      "top": 0.970382,
+      "margin": 0.94081,
+      "correct": true
+    },
+    {
+      "true": "bell pepper",
+      "pred": "capsicum",
+      "top": 0.68178,
+      "margin": 0.3636,
+      "correct": false
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 0.99983,
+      "margin": 0.99966,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cabbage",
+      "pred": "cabbage",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.856111,
+      "margin": 0.712407,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.856111,
+      "margin": 0.712407,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.637814,
+      "margin": 0.275779,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.989061,
+      "margin": 0.981605,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.954119,
+      "margin": 0.90827,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.748996,
+      "margin": 0.498015,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.976208,
+      "margin": 0.962617,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "bell pepper",
+      "top": 0.929026,
+      "margin": 0.85891,
+      "correct": false
+    },
+    {
+      "true": "capsicum",
+      "pred": "capsicum",
+      "top": 0.748686,
+      "margin": 0.557565,
+      "correct": true
+    },
+    {
+      "true": "capsicum",
+      "pred": "jalepeno",
+      "top": 0.625463,
+      "margin": 0.390973,
+      "correct": false
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 0.999897,
+      "margin": 0.999794,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 0.999897,
+      "margin": 0.999794,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 0.616948,
+      "margin": 0.500497,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "banana",
+      "top": 0.847696,
+      "margin": 0.709062,
+      "correct": false
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 0.99997,
+      "margin": 0.99994,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 0.99999,
+      "margin": 0.999983,
+      "correct": true
+    },
+    {
+      "true": "carrot",
+      "pred": "carrot",
+      "top": 0.999952,
+      "margin": 0.999912,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 0.999866,
+      "margin": 0.999734,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 0.999945,
+      "margin": 0.99989,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cauliflower",
+      "pred": "cauliflower",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "chilli pepper",
+      "top": 0.995397,
+      "margin": 0.993739,
+      "correct": true
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "chilli pepper",
+      "top": 0.995397,
+      "margin": 0.993739,
+      "correct": true
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "chilli pepper",
+      "top": 0.999867,
+      "margin": 0.999742,
+      "correct": true
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "bell pepper",
+      "top": 0.559064,
+      "margin": 0.121541,
+      "correct": false
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "jalepeno",
+      "top": 0.988355,
+      "margin": 0.979921,
+      "correct": false
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "chilli pepper",
+      "top": 0.999995,
+      "margin": 0.999991,
+      "correct": true
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "chilli pepper",
+      "top": 0.624231,
+      "margin": 0.267899,
+      "correct": true
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "jalepeno",
+      "top": 0.509302,
+      "margin": 0.307411,
+      "correct": false
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "chilli pepper",
+      "top": 0.999994,
+      "margin": 0.999992,
+      "correct": true
+    },
+    {
+      "true": "chilli pepper",
+      "pred": "chilli pepper",
+      "top": 0.999684,
+      "margin": 0.999583,
+      "correct": true
+    },
+    {
+      "true": "corn",
+      "pred": "corn",
+      "top": 0.549945,
+      "margin": 0.099896,
+      "correct": true
+    },
+    {
+      "true": "corn",
+      "pred": "corn",
+      "top": 0.999949,
+      "margin": 0.999899,
+      "correct": true
+    },
+    {
+      "true": "corn",
+      "pred": "corn",
+      "top": 0.858497,
+      "margin": 0.716994,
+      "correct": true
+    },
+    {
+      "true": "corn",
+      "pred": "sweetcorn",
+      "top": 0.985024,
+      "margin": 0.970048,
+      "correct": false
+    },
+    {
+      "true": "corn",
+      "pred": "corn",
+      "top": 0.862139,
+      "margin": 0.724278,
+      "correct": true
+    },
+    {
+      "true": "corn",
+      "pred": "sweetcorn",
+      "top": 0.999962,
+      "margin": 0.999924,
+      "correct": false
+    },
+    {
+      "true": "corn",
+      "pred": "sweetcorn",
+      "top": 0.953557,
+      "margin": 0.907114,
+      "correct": false
+    },
+    {
+      "true": "corn",
+      "pred": "corn",
+      "top": 0.795877,
+      "margin": 0.591754,
+      "correct": true
+    },
+    {
+      "true": "corn",
+      "pred": "corn",
+      "top": 0.8162,
+      "margin": 0.6324,
+      "correct": true
+    },
+    {
+      "true": "corn",
+      "pred": "corn",
+      "top": 0.91055,
+      "margin": 0.821102,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 0.999977,
+      "margin": 0.999955,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "cucumber",
+      "pred": "cucumber",
+      "top": 0.872332,
+      "margin": 0.744665,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.999978,
+      "margin": 0.999958,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.986526,
+      "margin": 0.973123,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.91523,
+      "margin": 0.833239,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.999926,
+      "margin": 0.999873,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.466327,
+      "margin": 0.11007,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "chilli pepper",
+      "top": 0.731027,
+      "margin": 0.551274,
+      "correct": false
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.967744,
+      "margin": 0.945266,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.624966,
+      "margin": 0.492567,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "eggplant",
+      "top": 0.99996,
+      "margin": 0.999943,
+      "correct": true
+    },
+    {
+      "true": "eggplant",
+      "pred": "tomato",
+      "top": 0.999169,
+      "margin": 0.998638,
+      "correct": false
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 0.99993,
+      "margin": 0.999863,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 0.999968,
+      "margin": 0.999936,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "garlic",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "garlic",
+      "pred": "ginger",
+      "top": 0.976058,
+      "margin": 0.952116,
+      "correct": false
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 0.999223,
+      "margin": 0.998614,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "ginger",
+      "pred": "ginger",
+      "top": 0.999998,
+      "margin": 0.999996,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.881371,
+      "margin": 0.775951,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.949862,
+      "margin": 0.909202,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.630899,
+      "margin": 0.276869,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.993527,
+      "margin": 0.989294,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.992407,
+      "margin": 0.987725,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.999225,
+      "margin": 0.998914,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "beetroot",
+      "top": 0.884954,
+      "margin": 0.776943,
+      "correct": false
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.389573,
+      "margin": 0.140512,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.995528,
+      "margin": 0.9935,
+      "correct": true
+    },
+    {
+      "true": "grapes",
+      "pred": "grapes",
+      "top": 0.869957,
+      "margin": 0.750629,
+      "correct": true
+    },
+    {
+      "true": "jalepeno",
+      "pred": "jalepeno",
+      "top": 0.572614,
+      "margin": 0.36187,
+      "correct": true
+    },
+    {
+      "true": "jalepeno",
+      "pred": "jalepeno",
+      "top": 0.562954,
+      "margin": 0.295174,
+      "correct": true
+    },
+    {
+      "true": "jalepeno",
+      "pred": "jalepeno",
+      "top": 0.974739,
+      "margin": 0.962611,
+      "correct": true
+    },
+    {
+      "true": "jalepeno",
+      "pred": "cucumber",
+      "top": 0.962527,
+      "margin": 0.925079,
+      "correct": false
+    },
+    {
+      "true": "jalepeno",
+      "pred": "cucumber",
+      "top": 0.999943,
+      "margin": 0.999891,
+      "correct": false
+    },
+    {
+      "true": "jalepeno",
+      "pred": "jalepeno",
+      "top": 0.861115,
+      "margin": 0.724882,
+      "correct": true
+    },
+    {
+      "true": "jalepeno",
+      "pred": "banana",
+      "top": 0.862165,
+      "margin": 0.7272,
+      "correct": false
+    },
+    {
+      "true": "jalepeno",
+      "pred": "jalepeno",
+      "top": 0.910262,
+      "margin": 0.872158,
+      "correct": true
+    },
+    {
+      "true": "jalepeno",
+      "pred": "cucumber",
+      "top": 0.665086,
+      "margin": 0.349118,
+      "correct": false
+    },
+    {
+      "true": "jalepeno",
+      "pred": "jalepeno",
+      "top": 0.99393,
+      "margin": 0.990289,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "kiwi",
+      "pred": "kiwi",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.99995,
+      "margin": 0.9999,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.99984,
+      "margin": 0.999743,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.999997,
+      "margin": 0.999994,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.999929,
+      "margin": 0.999858,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.999998,
+      "margin": 0.999996,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.999957,
+      "margin": 0.999932,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "lemon",
+      "pred": "lemon",
+      "top": 0.999998,
+      "margin": 0.999997,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.46753,
+      "margin": 0.297072,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.998912,
+      "margin": 0.997852,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.999782,
+      "margin": 0.99957,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.999499,
+      "margin": 0.998998,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.999349,
+      "margin": 0.998698,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.998888,
+      "margin": 0.997777,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.995268,
+      "margin": 0.991749,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.89072,
+      "margin": 0.808405,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.987904,
+      "margin": 0.976898,
+      "correct": true
+    },
+    {
+      "true": "lettuce",
+      "pred": "lettuce",
+      "top": 0.995173,
+      "margin": 0.993061,
+      "correct": true
+    },
+    {
+      "true": "mango",
+      "pred": "orange",
+      "top": 0.99922,
+      "margin": 0.998444,
+      "correct": false
+    },
+    {
+      "true": "mango",
+      "pred": "mango",
+      "top": 0.999068,
+      "margin": 0.998332,
+      "correct": true
+    },
+    {
+      "true": "mango",
+      "pred": "mango",
+      "top": 0.999788,
+      "margin": 0.999676,
+      "correct": true
+    },
+    {
+      "true": "mango",
+      "pred": "mango",
+      "top": 0.521038,
+      "margin": 0.158899,
+      "correct": true
+    },
+    {
+      "true": "mango",
+      "pred": "mango",
+      "top": 0.978777,
+      "margin": 0.963632,
+      "correct": true
+    },
+    {
+      "true": "mango",
+      "pred": "pear",
+      "top": 0.688128,
+      "margin": 0.48468,
+      "correct": false
+    },
+    {
+      "true": "mango",
+      "pred": "mango",
+      "top": 0.902038,
+      "margin": 0.836033,
+      "correct": true
+    },
+    {
+      "true": "mango",
+      "pred": "mango",
+      "top": 0.995652,
+      "margin": 0.991913,
+      "correct": true
+    },
+    {
+      "true": "mango",
+      "pred": "tomato",
+      "top": 0.506214,
+      "margin": 0.124817,
+      "correct": false
+    },
+    {
+      "true": "mango",
+      "pred": "potato",
+      "top": 0.898991,
+      "margin": 0.798203,
+      "correct": false
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.999997,
+      "margin": 0.999994,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.999997,
+      "margin": 0.999994,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.901443,
+      "margin": 0.845634,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.999875,
+      "margin": 0.99975,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.99985,
+      "margin": 0.999701,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.698501,
+      "margin": 0.397079,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.999996,
+      "margin": 0.999993,
+      "correct": true
+    },
+    {
+      "true": "onion",
+      "pred": "potato",
+      "top": 0.555119,
+      "margin": 0.182619,
+      "correct": false
+    },
+    {
+      "true": "onion",
+      "pred": "onion",
+      "top": 0.999808,
+      "margin": 0.999621,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.99023,
+      "margin": 0.98046,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.99023,
+      "margin": 0.98046,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.603928,
+      "margin": 0.207856,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.990753,
+      "margin": 0.982167,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.634296,
+      "margin": 0.268592,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.948524,
+      "margin": 0.897048,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.999541,
+      "margin": 0.999083,
+      "correct": true
+    },
+    {
+      "true": "orange",
+      "pred": "orange",
+      "top": 0.942209,
+      "margin": 0.884418,
+      "correct": true
+    },
+    {
+      "true": "paprika",
+      "pred": "paprika",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "paprika",
+      "pred": "paprika",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "paprika",
+      "pred": "paprika",
+      "top": 0.999678,
+      "margin": 0.999587,
+      "correct": true
+    },
+    {
+      "true": "paprika",
+      "pred": "paprika",
+      "top": 0.917386,
+      "margin": 0.83478,
+      "correct": true
+    },
+    {
+      "true": "paprika",
+      "pred": "bell pepper",
+      "top": 0.40644,
+      "margin": 0.123492,
+      "correct": false
+    },
+    {
+      "true": "paprika",
+      "pred": "capsicum",
+      "top": 0.994666,
+      "margin": 0.991416,
+      "correct": false
+    },
+    {
+      "true": "paprika",
+      "pred": "bell pepper",
+      "top": 0.919003,
+      "margin": 0.843286,
+      "correct": false
+    },
+    {
+      "true": "paprika",
+      "pred": "paprika",
+      "top": 0.967841,
+      "margin": 0.935682,
+      "correct": true
+    },
+    {
+      "true": "paprika",
+      "pred": "chilli pepper",
+      "top": 0.998427,
+      "margin": 0.997353,
+      "correct": false
+    },
+    {
+      "true": "paprika",
+      "pred": "chilli pepper",
+      "top": 0.998719,
+      "margin": 0.997796,
+      "correct": false
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 0.999811,
+      "margin": 0.999713,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pear",
+      "pred": "pear",
+      "top": 0.999811,
+      "margin": 0.999713,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 0.987158,
+      "margin": 0.975579,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 0.999706,
+      "margin": 0.999414,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 0.939928,
+      "margin": 0.887611,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 0.998993,
+      "margin": 0.998264,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 0.999354,
+      "margin": 0.999003,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 0.933322,
+      "margin": 0.866644,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 0.999992,
+      "margin": 0.999984,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "spinach",
+      "top": 0.633499,
+      "margin": 0.422311,
+      "correct": false
+    },
+    {
+      "true": "peas",
+      "pred": "peas",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "peas",
+      "pred": "lettuce",
+      "top": 0.999931,
+      "margin": 0.999862,
+      "correct": false
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pineapple",
+      "pred": "pineapple",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 0.999997,
+      "margin": 0.999995,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 0.695878,
+      "margin": 0.407296,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 0.999812,
+      "margin": 0.999713,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "pomegranate",
+      "pred": "pomegranate",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.999806,
+      "margin": 0.999612,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.999934,
+      "margin": 0.999868,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.959737,
+      "margin": 0.928505,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.996902,
+      "margin": 0.993858,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.999964,
+      "margin": 0.999928,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.999988,
+      "margin": 0.999977,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.999582,
+      "margin": 0.999204,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "potato",
+      "top": 0.999996,
+      "margin": 0.999994,
+      "correct": true
+    },
+    {
+      "true": "potato",
+      "pred": "sweetpotato",
+      "top": 0.927744,
+      "margin": 0.855488,
+      "correct": false
+    },
+    {
+      "true": "raddish",
+      "pred": "banana",
+      "top": 0.548029,
+      "margin": 0.097354,
+      "correct": false
+    },
+    {
+      "true": "raddish",
+      "pred": "banana",
+      "top": 0.548029,
+      "margin": 0.097354,
+      "correct": false
+    },
+    {
+      "true": "raddish",
+      "pred": "raddish",
+      "top": 0.996596,
+      "margin": 0.993451,
+      "correct": true
+    },
+    {
+      "true": "raddish",
+      "pred": "raddish",
+      "top": 0.998845,
+      "margin": 0.997801,
+      "correct": true
+    },
+    {
+      "true": "raddish",
+      "pred": "raddish",
+      "top": 0.993888,
+      "margin": 0.987784,
+      "correct": true
+    },
+    {
+      "true": "raddish",
+      "pred": "spinach",
+      "top": 0.900334,
+      "margin": 0.831598,
+      "correct": false
+    },
+    {
+      "true": "raddish",
+      "pred": "raddish",
+      "top": 0.994054,
+      "margin": 0.990938,
+      "correct": true
+    },
+    {
+      "true": "raddish",
+      "pred": "tomato",
+      "top": 0.586741,
+      "margin": 0.370253,
+      "correct": false
+    },
+    {
+      "true": "raddish",
+      "pred": "raddish",
+      "top": 0.975981,
+      "margin": 0.951967,
+      "correct": true
+    },
+    {
+      "true": "raddish",
+      "pred": "raddish",
+      "top": 0.999867,
+      "margin": 0.999757,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.999997,
+      "margin": 0.999995,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.745206,
+      "margin": 0.582353,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.999995,
+      "margin": 0.999991,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.999971,
+      "margin": 0.999956,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.999999,
+      "margin": 0.999998,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.999918,
+      "margin": 0.999843,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.999902,
+      "margin": 0.999804,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "soy beans",
+      "top": 0.999998,
+      "margin": 0.999996,
+      "correct": true
+    },
+    {
+      "true": "soy beans",
+      "pred": "sweetpotato",
+      "top": 0.734618,
+      "margin": 0.532245,
+      "correct": false
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.999998,
+      "margin": 0.999997,
+      "correct": true
+    },
+    {
+      "true": "spinach",
+      "pred": "lettuce",
+      "top": 0.655738,
+      "margin": 0.311478,
+      "correct": false
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.847132,
+      "margin": 0.699375,
+      "correct": true
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.636078,
+      "margin": 0.294042,
+      "correct": true
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.99943,
+      "margin": 0.999121,
+      "correct": true
+    },
+    {
+      "true": "spinach",
+      "pred": "cabbage",
+      "top": 0.99989,
+      "margin": 0.999783,
+      "correct": false
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.981372,
+      "margin": 0.962909,
+      "correct": true
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.708539,
+      "margin": 0.425955,
+      "correct": true
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.920314,
+      "margin": 0.844021,
+      "correct": true
+    },
+    {
+      "true": "spinach",
+      "pred": "spinach",
+      "top": 0.797827,
+      "margin": 0.595667,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.979579,
+      "margin": 0.959158,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.997282,
+      "margin": 0.994564,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.993708,
+      "margin": 0.987416,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.982632,
+      "margin": 0.965264,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.999913,
+      "margin": 0.999827,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.985024,
+      "margin": 0.970048,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.983519,
+      "margin": 0.967038,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.999958,
+      "margin": 0.999916,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "sweetcorn",
+      "top": 0.999678,
+      "margin": 0.999356,
+      "correct": true
+    },
+    {
+      "true": "sweetcorn",
+      "pred": "corn",
+      "top": 0.549945,
+      "margin": 0.099896,
+      "correct": false
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "pomegranate",
+      "top": 0.875944,
+      "margin": 0.791964,
+      "correct": false
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "pomegranate",
+      "top": 0.875944,
+      "margin": 0.791964,
+      "correct": false
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 0.999994,
+      "margin": 0.999989,
+      "correct": true
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 0.999976,
+      "margin": 0.999962,
+      "correct": true
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "sweetpotato",
+      "pred": "sweetpotato",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.994824,
+      "margin": 0.991992,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.994824,
+      "margin": 0.991992,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.998438,
+      "margin": 0.996899,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.536878,
+      "margin": 0.334086,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.997802,
+      "margin": 0.995954,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.999846,
+      "margin": 0.999705,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.999809,
+      "margin": 0.999618,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.999426,
+      "margin": 0.99891,
+      "correct": true
+    },
+    {
+      "true": "tomato",
+      "pred": "tomato",
+      "top": 0.832732,
+      "margin": 0.757034,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.999943,
+      "margin": 0.999911,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.999943,
+      "margin": 0.999911,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "chilli pepper",
+      "top": 0.407855,
+      "margin": 0.137989,
+      "correct": false
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.99999,
+      "margin": 0.999983,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.995944,
+      "margin": 0.992014,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.839063,
+      "margin": 0.68033,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.998748,
+      "margin": 0.998127,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "raddish",
+      "top": 0.990668,
+      "margin": 0.985047,
+      "correct": false
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.987433,
+      "margin": 0.975928,
+      "correct": true
+    },
+    {
+      "true": "turnip",
+      "pred": "turnip",
+      "top": 0.701598,
+      "margin": 0.410602,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 0.999997,
+      "margin": 0.999995,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 0.999965,
+      "margin": 0.999946,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    },
+    {
+      "true": "watermelon",
+      "pred": "watermelon",
+      "top": 1.0,
+      "margin": 1.0,
+      "correct": true
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "confidence": 0.5,
+      "margin": 0.1,
+      "known_n": 346,
+      "coverage": 0.9692,
+      "known_accuracy": 0.8584,
+      "known_wrong": 49
+    },
+    {
+      "confidence": 0.5,
+      "margin": 0.2,
+      "known_n": 342,
+      "coverage": 0.958,
+      "known_accuracy": 0.8655,
+      "known_wrong": 46
+    },
+    {
+      "confidence": 0.5,
+      "margin": 0.4,
+      "known_n": 323,
+      "coverage": 0.9048,
+      "known_accuracy": 0.8824,
+      "known_wrong": 38
+    },
+    {
+      "confidence": 0.5,
+      "margin": 0.6,
+      "known_n": 302,
+      "coverage": 0.8459,
+      "known_accuracy": 0.9007,
+      "known_wrong": 30
+    },
+    {
+      "confidence": 0.5,
+      "margin": 0.8,
+      "known_n": 280,
+      "coverage": 0.7843,
+      "known_accuracy": 0.9143,
+      "known_wrong": 24
+    },
+    {
+      "confidence": 0.7,
+      "margin": 0.1,
+      "known_n": 314,
+      "coverage": 0.8796,
+      "known_accuracy": 0.8917,
+      "known_wrong": 34
+    },
+    {
+      "confidence": 0.7,
+      "margin": 0.2,
+      "known_n": 314,
+      "coverage": 0.8796,
+      "known_accuracy": 0.8917,
+      "known_wrong": 34
+    },
+    {
+      "confidence": 0.7,
+      "margin": 0.4,
+      "known_n": 314,
+      "coverage": 0.8796,
+      "known_accuracy": 0.8917,
+      "known_wrong": 34
+    },
+    {
+      "confidence": 0.7,
+      "margin": 0.6,
+      "known_n": 302,
+      "coverage": 0.8459,
+      "known_accuracy": 0.9007,
+      "known_wrong": 30
+    },
+    {
+      "confidence": 0.7,
+      "margin": 0.8,
+      "known_n": 280,
+      "coverage": 0.7843,
+      "known_accuracy": 0.9143,
+      "known_wrong": 24
+    },
+    {
+      "confidence": 0.8,
+      "margin": 0.1,
+      "known_n": 302,
+      "coverage": 0.8459,
+      "known_accuracy": 0.9007,
+      "known_wrong": 30
+    },
+    {
+      "confidence": 0.8,
+      "margin": 0.2,
+      "known_n": 302,
+      "coverage": 0.8459,
+      "known_accuracy": 0.9007,
+      "known_wrong": 30
+    },
+    {
+      "confidence": 0.8,
+      "margin": 0.4,
+      "known_n": 302,
+      "coverage": 0.8459,
+      "known_accuracy": 0.9007,
+      "known_wrong": 30
+    },
+    {
+      "confidence": 0.8,
+      "margin": 0.6,
+      "known_n": 302,
+      "coverage": 0.8459,
+      "known_accuracy": 0.9007,
+      "known_wrong": 30
+    },
+    {
+      "confidence": 0.8,
+      "margin": 0.8,
+      "known_n": 280,
+      "coverage": 0.7843,
+      "known_accuracy": 0.9143,
+      "known_wrong": 24
+    },
+    {
+      "confidence": 0.9,
+      "margin": 0.1,
+      "known_n": 278,
+      "coverage": 0.7787,
+      "known_accuracy": 0.9173,
+      "known_wrong": 23
+    },
+    {
+      "confidence": 0.9,
+      "margin": 0.2,
+      "known_n": 278,
+      "coverage": 0.7787,
+      "known_accuracy": 0.9173,
+      "known_wrong": 23
+    },
+    {
+      "confidence": 0.9,
+      "margin": 0.4,
+      "known_n": 278,
+      "coverage": 0.7787,
+      "known_accuracy": 0.9173,
+      "known_wrong": 23
+    },
+    {
+      "confidence": 0.9,
+      "margin": 0.6,
+      "known_n": 278,
+      "coverage": 0.7787,
+      "known_accuracy": 0.9173,
+      "known_wrong": 23
+    },
+    {
+      "confidence": 0.9,
+      "margin": 0.8,
+      "known_n": 278,
+      "coverage": 0.7787,
+      "known_accuracy": 0.9173,
+      "known_wrong": 23
+    },
+    {
+      "confidence": 0.95,
+      "margin": 0.1,
+      "known_n": 261,
+      "coverage": 0.7311,
+      "known_accuracy": 0.931,
+      "known_wrong": 18
+    },
+    {
+      "confidence": 0.95,
+      "margin": 0.2,
+      "known_n": 261,
+      "coverage": 0.7311,
+      "known_accuracy": 0.931,
+      "known_wrong": 18
+    },
+    {
+      "confidence": 0.95,
+      "margin": 0.4,
+      "known_n": 261,
+      "coverage": 0.7311,
+      "known_accuracy": 0.931,
+      "known_wrong": 18
+    },
+    {
+      "confidence": 0.95,
+      "margin": 0.6,
+      "known_n": 261,
+      "coverage": 0.7311,
+      "known_accuracy": 0.931,
+      "known_wrong": 18
+    },
+    {
+      "confidence": 0.95,
+      "margin": 0.8,
+      "known_n": 261,
+      "coverage": 0.7311,
+      "known_accuracy": 0.931,
+      "known_wrong": 18
+    },
+    {
+      "confidence": 0.98,
+      "margin": 0.1,
+      "known_n": 243,
+      "coverage": 0.6807,
+      "known_accuracy": 0.9424,
+      "known_wrong": 14
+    },
+    {
+      "confidence": 0.98,
+      "margin": 0.2,
+      "known_n": 243,
+      "coverage": 0.6807,
+      "known_accuracy": 0.9424,
+      "known_wrong": 14
+    },
+    {
+      "confidence": 0.98,
+      "margin": 0.4,
+      "known_n": 243,
+      "coverage": 0.6807,
+      "known_accuracy": 0.9424,
+      "known_wrong": 14
+    },
+    {
+      "confidence": 0.98,
+      "margin": 0.6,
+      "known_n": 243,
+      "coverage": 0.6807,
+      "known_accuracy": 0.9424,
+      "known_wrong": 14
+    },
+    {
+      "confidence": 0.98,
+      "margin": 0.8,
+      "known_n": 243,
+      "coverage": 0.6807,
+      "known_accuracy": 0.9424,
+      "known_wrong": 14
+    }
+  ]
+}

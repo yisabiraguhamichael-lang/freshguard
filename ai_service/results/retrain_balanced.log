@@ -1,0 +1,82 @@
+﻿Smart Food Storage - AI benchmark
+  TensorFlow: 2.16.1
+  devices: ['CPU']
+  smoke mode: False
+
+Dataset
+  root: C:\Users\Mark\Desktop\full project\ai_service\.dataset_resized
+  layout: pre_split
+  classes: 36
+  valid images: 2914
+  corrupt skipped: 0
+  duplicates skipped: 911
+  train: 2036
+  validation: 439
+  test: 439
+[MODEL] Loaded cached weights from C:\Users\Mark\.keras\models\mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5 (no download).
+[mobilenet_v2] balanced class weights: min=0.84 max=1.26
+
+[mobilenet_v2] training 2,600,292 parameters (2036 train images).
+python.exe : C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: 
+UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The 
+Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+At C:\Users\Mark\Desktop\full project\ai_service\run_retrain.ps1:14 char:1
++ & $py train.py `
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Mark\....buffer_size)`).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/12
+
+Epoch 1: val_accuracy improved from None to 0.62187, saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 1: finished saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+1018/1018 - 68s - 67ms/step - accuracy: 0.2471 - loss: 3.2788 - val_accuracy: 0.6219 - val_loss: 2.0457 - learning_rate: 0.0010
+Epoch 2/12
+
+Epoch 2: val_accuracy improved from 0.62187 to 0.67198, saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 2: finished saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+1018/1018 - 56s - 55ms/step - accuracy: 0.4214 - loss: 2.3673 - val_accuracy: 0.6720 - val_loss: 2.0137 - learning_rate: 0.0010
+Epoch 3/12
+
+Epoch 3: val_accuracy improved from 0.67198 to 0.67654, saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 3: finished saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+1018/1018 - 58s - 57ms/step - accuracy: 0.4676 - loss: 2.0696 - val_accuracy: 0.6765 - val_loss: 1.9643 - learning_rate: 0.0010
+Epoch 4/12
+
+Epoch 4: val_accuracy improved from 0.67654 to 0.69021, saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 4: finished saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+1018/1018 - 60s - 58ms/step - accuracy: 0.5088 - loss: 1.8537 - val_accuracy: 0.6902 - val_loss: 1.9241 - learning_rate: 0.0010
+Epoch 5/12
+
+Training failed for mobilenet_v2.
+Traceback (most recent call last):
+  File "C:\Users\Mark\Desktop\full project\ai_service\train.py", line 1882, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\Mark\Desktop\full project\ai_service\train.py", line 1827, in main
+    results[model_key] = train_candidate(
+                         ^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark\Desktop\full project\ai_service\train.py", line 920, in train_candidate
+    first_history = model.fit(
+                    ^^^^^^^^^^
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\utils\traceback_utils.py", line 
+122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\tensorflow\python\eager\execute.py", line 53, 
+in quick_execute
+    tensors = pywrap_tfe.TFE_Py_Execute(ctx._handle, device_name, op_name,
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tensorflow.python.framework.errors_impl.AbortedError: Graph execution error:
+
+Detected at node StatefulPartitionedCall/mobilenet_v2_1/block_16_project_1/convolution defined at (most recent call 
+last):
+<stack traces unavailable>
+Operation received an exception:Status: 1, message: could not create a memory object, in file 
+tensorflow/core/kernels/mkl/mkl_conv_ops.cc:1112
+	 [[{{node StatefulPartitionedCall/mobilenet_v2_1/block_16_project_1/convolution}}]] 
+[Op:__inference_multi_step_on_iterator_9708]

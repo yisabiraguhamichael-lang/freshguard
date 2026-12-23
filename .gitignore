@@ -1,0 +1,86 @@
+# Local runtime and generated data
+backups/
+backend/db.sqlite3
+backend/db.sqlite3-*
+backend/staticfiles/
+backend/media/
+frontend/dist/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ─────────────────────────────────────────────────────────────
+# ML dataset + model weights — do NOT commit (too large for git)
+# ─────────────────────────────────────────────────────────────
+backend/dataset/
+backend/models/*.pt
+backend/models/*.pth
+backend/models/*.h5
+backend/models/*.onnx
+backend/models/*.pkl
+backend/models/*.joblib
+
+# AI service — ignore hidden/compat datasets and any image dataset under it
+ai_service/.dataset_training_compatible/
+ai_service/dataset/
+ai_service/datasets/
+ai_service/**/*.jpg
+ai_service/**/*.jpeg
+ai_service/**/*.png
+ai_service/**/*.JPG
+ai_service/**/*.JPEG
+ai_service/**/*.PNG
+
+# AI service venv and weights
+ai_service/venv/
+ai_service/.venv/
+ai_service/__pycache__/
+ai_service/models/*.pt
+ai_service/models/*.pth
+ai_service/models/*.h5
+ai_service/models/*.onnx
+ai_service/models/*.pkl
+ai_service/models/*.keras
+ai_service/models/*.hdf5
+ai_service/models/*.tflite
+ai_service/models/*.pb
+ai_service/models/*.bin
+ai_service/models/.candidates/
+ai_service/models/.continue_candidates/
+ai_service/models/backup_*/
+ai_service/models/class_names.json
+ai_service/models/champion_metadata.json
+
+# Catch any other Keras / TF model files anywhere in the repo
+*.keras
+*.hdf5
+*.tflite
+*.pb
+*.bin
+*.ckpt
+*.ckpt-*
+*.index
+*.meta
+*.data-00000-of-00001
+
+# Large data dumps / SQL / exports (optional — remove this block
+# if you actually want to commit these)
+backend/postgres_dump.sql
+backend/sqlite_export.json

@@ -1,0 +1,47 @@
+# FreshGuard FastAPI + TensorFlow service (systemd).
+#
+# Install:
+#   sudo cp deploy/systemd/freshguard-ai.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now freshguard-ai
+#
+# The AI container/host is memory-hungry: TensorFlow is imported lazily, so
+# /health, /metrics and /results stay available even when /predict cannot load
+# the model. Keep the single-worker model below; more workers multiply memory.
+
+[Unit]
+Description=FreshGuard AI inference service
+Documentation=file:///opt/freshguard/docs/DEPLOYMENT.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=freshguard
+Group=freshguard
+WorkingDirectory=/opt/freshguard/ai_service
+Environment=LOG_LEVEL=INFO
+Environment=TF_ENABLE_ONEDNN_OPTS=0
+Environment=TF_NUM_INTRAOP_THREADS=1
+Environment=TF_NUM_INTEROP_THREADS=1
+Environment=OMP_NUM_THREADS=1
+ExecStart=/opt/freshguard/ai_service/.venv/bin/uvicorn api:app \
+    --host 127.0.0.1 \
+    --port 8001 \
+    --workers 1 \
+    --proxy-headers \
+    --forwarded-allow-ips 127.0.0.1
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/freshguard/ai_service
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

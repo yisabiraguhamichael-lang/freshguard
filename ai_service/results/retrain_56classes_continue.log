@@ -1,0 +1,75 @@
+﻿Smart Food Storage - AI benchmark
+  TensorFlow: 2.16.1
+  devices: ['CPU']
+  smoke mode: False
+
+Dataset
+  root: C:\Users\Mark\Desktop\full project\ai_service\.dataset_training_compatible\train
+  layout: unsplit
+  classes: 56
+  valid images: 17550
+  corrupt skipped: 0
+  duplicates skipped: 10
+  train: 12276
+  validation: 2637
+  test: 2637
+[MODEL] Loaded cached weights from C:\Users\Mark\.keras\models\mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5 (no download).
+[mobilenet_v2] balanced class weights: min=0.36 max=4.87
+
+[mobilenet_v2] training 2,605,432 parameters (12276 train images).
+Epoch 1/3
+python.exe : C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: 
+UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The 
+Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+At line:2 char:638
++ ... _LEVEL='2'; & $py train.py --models mobilenet_v2 --dataset-dir '.data ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Mark\....buffer_size)`).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.data_adapter = data_adapters.get_data_adapter(
+C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:164: 
+UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate 
+at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+
+Epoch 1: val_accuracy improved from None to 0.01782, saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 1: finished saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+12276/12276 - 526s - 43ms/step - accuracy: 0.0103 - loss: 3.9729 - val_accuracy: 0.0178 - val_loss: 89.1788 - learning_rate: 0.0010
+Epoch 2/3
+
+Epoch 2: val_accuracy improved from 0.01782 to 0.01972, saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 2: finished saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 2: ReduceLROnPlateau reducing learning rate to 0.0005000000237487257.
+12276/12276 - 505s - 41ms/step - accuracy: 0.0106 - loss: 4.0049 - val_accuracy: 0.0197 - val_loss: 89.6643 - learning_rate: 0.0010
+Epoch 3/3
+
+Epoch 3: val_accuracy did not improve from 0.01972
+
+Epoch 3: ReduceLROnPlateau reducing learning rate to 0.0002500000118743628.
+12276/12276 - 442s - 36ms/step - accuracy: 0.0053 - loss: 4.0459 - val_accuracy: 0.0193 - val_loss: 89.3465 - learning_rate: 5.0000e-04
+Restoring model weights from the end of the best epoch: 2.
+C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:164: 
+UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate 
+at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:164: 
+UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate 
+at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+[mobilenet_v2] test accuracy=0.0190 f1=0.0123 auc=0.47474607668114777
+WARNING:tensorflow:From 
+C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name 
+tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+
+Benchmark complete
+  champion: MobileNetV2
+  test F1: 0.0123
+  test accuracy: 0.0190
+  model: C:\Users\Mark\Desktop\full project\ai_service\models\champion_model.keras
+  report: C:\Users\Mark\Desktop\full project\ai_service\results\benchmark_report.json
+  duration: 39m 16s

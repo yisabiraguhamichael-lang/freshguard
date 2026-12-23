@@ -1,0 +1,1960 @@
+{
+  "generated_at": "2026-12-04T13:07:53+00:00",
+  "service": "Smart Food Storage AI Service",
+  "dataset": {
+    "root": "C:\\Users\\Mark\\Desktop\\full project\\ai_service\\.dataset_training_compatible\\train",
+    "layout": "unsplit",
+    "detected_splits": {},
+    "classes": [
+      "apple",
+      "banana",
+      "beetroot",
+      "bell pepper",
+      "bread",
+      "butter",
+      "cabbage",
+      "capsicum",
+      "carrot",
+      "carrots",
+      "cauliflower",
+      "cheese",
+      "chicken",
+      "chilli pepper",
+      "corn",
+      "cucumber",
+      "eggplant",
+      "eggs",
+      "fish",
+      "fresh_bread",
+      "fresh_dairy",
+      "fresh_fruits",
+      "fresh_vegetables",
+      "garlic",
+      "ginger",
+      "grapes",
+      "jalepeno",
+      "kiwi",
+      "lemon",
+      "lettuce",
+      "mango",
+      "milk",
+      "onion",
+      "onions",
+      "orange",
+      "paprika",
+      "pear",
+      "peas",
+      "peppers",
+      "pineapple",
+      "pomegranate",
+      "potato",
+      "raddish",
+      "soy beans",
+      "spinach",
+      "spoiled_bread",
+      "spoiled_dairy",
+      "spoiled_fruits",
+      "spoiled_vegetables",
+      "strawberry",
+      "sweetcorn",
+      "sweetpotato",
+      "tomato",
+      "turnip",
+      "watermelon",
+      "yogurt"
+    ],
+    "class_count": 56,
+    "valid_images": 17550,
+    "skipped_corrupt_images": 0,
+    "skipped_duplicate_images": 10,
+    "sample_corrupt_paths": [],
+    "class_counts": {
+      "apple": 721,
+      "banana": 670,
+      "beetroot": 78,
+      "bell pepper": 85,
+      "bread": 597,
+      "butter": 577,
+      "cabbage": 82,
+      "capsicum": 84,
+      "carrot": 77,
+      "carrots": 572,
+      "cauliflower": 75,
+      "cheese": 597,
+      "chicken": 599,
+      "chilli pepper": 86,
+      "corn": 81,
+      "cucumber": 686,
+      "eggplant": 78,
+      "eggs": 587,
+      "fish": 600,
+      "fresh_bread": 197,
+      "fresh_dairy": 203,
+      "fresh_fruits": 447,
+      "fresh_vegetables": 412,
+      "garlic": 87,
+      "ginger": 65,
+      "grapes": 880,
+      "jalepeno": 83,
+      "kiwi": 84,
+      "lemon": 76,
+      "lettuce": 688,
+      "mango": 673,
+      "milk": 581,
+      "onion": 80,
+      "onions": 585,
+      "orange": 661,
+      "paprika": 75,
+      "pear": 81,
+      "peas": 92,
+      "peppers": 574,
+      "pineapple": 93,
+      "pomegranate": 75,
+      "potato": 72,
+      "raddish": 77,
+      "soy beans": 93,
+      "spinach": 90,
+      "spoiled_bread": 290,
+      "spoiled_dairy": 264,
+      "spoiled_fruits": 286,
+      "spoiled_vegetables": 464,
+      "strawberry": 600,
+      "sweetcorn": 72,
+      "sweetpotato": 65,
+      "tomato": 686,
+      "turnip": 91,
+      "watermelon": 80,
+      "yogurt": 596
+    },
+    "used_images": 17550,
+    "used_class_counts": {
+      "apple": 721,
+      "banana": 670,
+      "beetroot": 78,
+      "bell pepper": 85,
+      "bread": 597,
+      "butter": 577,
+      "cabbage": 82,
+      "capsicum": 84,
+      "carrot": 77,
+      "carrots": 572,
+      "cauliflower": 75,
+      "cheese": 597,
+      "chicken": 599,
+      "chilli pepper": 86,
+      "corn": 81,
+      "cucumber": 686,
+      "eggplant": 78,
+      "eggs": 587,
+      "fish": 600,
+      "fresh_bread": 197,
+      "fresh_dairy": 203,
+      "fresh_fruits": 447,
+      "fresh_vegetables": 412,
+      "garlic": 87,
+      "ginger": 65,
+      "grapes": 880,
+      "jalepeno": 83,
+      "kiwi": 84,
+      "lemon": 76,
+      "lettuce": 688,
+      "mango": 673,
+      "milk": 581,
+      "onion": 80,
+      "onions": 585,
+      "orange": 661,
+      "paprika": 75,
+      "pear": 81,
+      "peas": 92,
+      "peppers": 574,
+      "pineapple": 93,
+      "pomegranate": 75,
+      "potato": 72,
+      "raddish": 77,
+      "soy beans": 93,
+      "spinach": 90,
+      "spoiled_bread": 290,
+      "spoiled_dairy": 264,
+      "spoiled_fruits": 286,
+      "spoiled_vegetables": 464,
+      "strawberry": 600,
+      "sweetcorn": 72,
+      "sweetpotato": 65,
+      "tomato": 686,
+      "turnip": 91,
+      "watermelon": 80,
+      "yogurt": 596
+    },
+    "split": {
+      "mode": "stratified",
+      "requested_validation_fraction": 0.15,
+      "requested_test_fraction": 0.15,
+      "actual_counts": {
+        "train": 12276,
+        "validation": 2637,
+        "test": 2637
+      },
+      "actual_fractions": {
+        "train": 0.6995,
+        "validation": 0.1503,
+        "test": 0.1503
+      },
+      "class_distribution": {
+        "train": {
+          "0": 505,
+          "1": 470,
+          "2": 54,
+          "3": 59,
+          "4": 417,
+          "5": 403,
+          "6": 58,
+          "7": 58,
+          "8": 53,
+          "9": 400,
+          "10": 53,
+          "11": 417,
+          "12": 419,
+          "13": 60,
+          "14": 57,
+          "15": 480,
+          "16": 54,
+          "17": 411,
+          "18": 420,
+          "19": 137,
+          "20": 143,
+          "21": 313,
+          "22": 288,
+          "23": 61,
+          "24": 45,
+          "25": 616,
+          "26": 59,
+          "27": 58,
+          "28": 54,
+          "29": 482,
+          "30": 471,
+          "31": 407,
+          "32": 56,
+          "33": 409,
+          "34": 463,
+          "35": 53,
+          "36": 57,
+          "37": 64,
+          "38": 402,
+          "39": 65,
+          "40": 53,
+          "41": 50,
+          "42": 53,
+          "43": 65,
+          "44": 62,
+          "45": 202,
+          "46": 184,
+          "47": 200,
+          "48": 324,
+          "49": 420,
+          "50": 50,
+          "51": 45,
+          "52": 480,
+          "53": 63,
+          "54": 56,
+          "55": 418
+        },
+        "validation": {
+          "0": 108,
+          "1": 100,
+          "2": 12,
+          "3": 13,
+          "4": 90,
+          "5": 87,
+          "6": 12,
+          "7": 13,
+          "8": 12,
+          "9": 86,
+          "10": 11,
+          "11": 90,
+          "12": 90,
+          "13": 13,
+          "14": 12,
+          "15": 103,
+          "16": 12,
+          "17": 88,
+          "18": 90,
+          "19": 30,
+          "20": 30,
+          "21": 67,
+          "22": 62,
+          "23": 13,
+          "24": 10,
+          "25": 132,
+          "26": 12,
+          "27": 13,
+          "28": 11,
+          "29": 103,
+          "30": 101,
+          "31": 87,
+          "32": 12,
+          "33": 88,
+          "34": 99,
+          "35": 11,
+          "36": 12,
+          "37": 14,
+          "38": 86,
+          "39": 14,
+          "40": 11,
+          "41": 11,
+          "42": 12,
+          "43": 14,
+          "44": 14,
+          "45": 44,
+          "46": 40,
+          "47": 43,
+          "48": 70,
+          "49": 90,
+          "50": 11,
+          "51": 10,
+          "52": 103,
+          "53": 14,
+          "54": 12,
+          "55": 89
+        },
+        "test": {
+          "0": 108,
+          "1": 100,
+          "2": 12,
+          "3": 13,
+          "4": 90,
+          "5": 87,
+          "6": 12,
+          "7": 13,
+          "8": 12,
+          "9": 86,
+          "10": 11,
+          "11": 90,
+          "12": 90,
+          "13": 13,
+          "14": 12,
+          "15": 103,
+          "16": 12,
+          "17": 88,
+          "18": 90,
+          "19": 30,
+          "20": 30,
+          "21": 67,
+          "22": 62,
+          "23": 13,
+          "24": 10,
+          "25": 132,
+          "26": 12,
+          "27": 13,
+          "28": 11,
+          "29": 103,
+          "30": 101,
+          "31": 87,
+          "32": 12,
+          "33": 88,
+          "34": 99,
+          "35": 11,
+          "36": 12,
+          "37": 14,
+          "38": 86,
+          "39": 14,
+          "40": 11,
+          "41": 11,
+          "42": 12,
+          "43": 14,
+          "44": 14,
+          "45": 44,
+          "46": 40,
+          "47": 43,
+          "48": 70,
+          "49": 90,
+          "50": 11,
+          "51": 10,
+          "52": 103,
+          "53": 14,
+          "54": 12,
+          "55": 89
+        }
+      }
+    },
+    "image_size": 128,
+    "counts": {
+      "train": 11856,
+      "validation": 2547,
+      "test": 2547
+    }
+  },
+  "training_config": {
+    "epochs": 3,
+    "class_weights": "balanced",
+    "fine_tune_epochs": 0,
+    "fine_tune_layers": 0,
+    "batch_size": 1,
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 1e-05,
+    "seed": 42,
+    "smoke_run": false,
+    "max_samples_per_class": null,
+    "total_training_seconds": 2356.25
+  },
+  "algorithms": {
+    "mobilenet_v2": {
+      "key": "mobilenet_v2",
+      "display_name": "MobileNetV2",
+      "transfer_learning": true,
+      "parameters": 2605432,
+      "training_seconds": 1476.363,
+      "history": {
+        "accuracy": [
+          0.010345389135181904,
+          0.01058976911008358,
+          0.00529488455504179
+        ],
+        "loss": [
+          3.9728798866271973,
+          4.004873752593994,
+          4.045851230621338
+        ],
+        "val_accuracy": [
+          0.01782328449189663,
+          0.019719377160072327,
+          0.019340159371495247
+        ],
+        "val_loss": [
+          89.1788101196289,
+          89.66434478759766,
+          89.34654998779297
+        ],
+        "learning_rate": [
+          0.0010000000474974513,
+          0.0010000000474974513,
+          0.0005000000237487257
+        ]
+      },
+      "train": {
+        "loss": 89.75003814697266,
+        "accuracy": 0.018165526230042358,
+        "precision_macro": 0.026155628697013402,
+        "recall_macro": 0.016901522582933967,
+        "f1_macro": 0.010445741536440943,
+        "precision_weighted": 0.049257035165711775,
+        "recall_weighted": 0.018165526230042358,
+        "f1_weighted": 0.016441414486013276,
+        "roc_auc_macro": 0.4822935493773816,
+        "classification_report": {
+          "apple": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 505.0
+          },
+          "banana": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 470.0
+          },
+          "beetroot": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 54.0
+          },
+          "bell pepper": {
+            "precision": 0.00410958904109589,
+            "recall": 0.1016949152542373,
+            "f1-score": 0.007899934167215274,
+            "support": 59.0
+          },
+          "bread": {
+            "precision": 0.047839506172839504,
+            "recall": 0.07434052757793765,
+            "f1-score": 0.05821596244131456,
+            "support": 417.0
+          },
+          "butter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 403.0
+          },
+          "cabbage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "capsicum": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "carrot": {
+            "precision": 0.006472491909385114,
+            "recall": 0.03773584905660377,
+            "f1-score": 0.011049723756906077,
+            "support": 53.0
+          },
+          "carrots": {
+            "precision": 0.03115727002967359,
+            "recall": 0.0525,
+            "f1-score": 0.03910614525139665,
+            "support": 400.0
+          },
+          "cauliflower": {
+            "precision": 0.008823529411764706,
+            "recall": 0.05660377358490566,
+            "f1-score": 0.015267175572519083,
+            "support": 53.0
+          },
+          "cheese": {
+            "precision": 0.02,
+            "recall": 0.004796163069544364,
+            "f1-score": 0.007736943907156673,
+            "support": 417.0
+          },
+          "chicken": {
+            "precision": 0.0125,
+            "recall": 0.002386634844868735,
+            "f1-score": 0.004008016032064128,
+            "support": 419.0
+          },
+          "chilli pepper": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 60.0
+          },
+          "corn": {
+            "precision": 0.0048543689320388345,
+            "recall": 0.017543859649122806,
+            "f1-score": 0.0076045627376425855,
+            "support": 57.0
+          },
+          "cucumber": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 480.0
+          },
+          "eggplant": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 54.0
+          },
+          "eggs": {
+            "precision": 0.3125,
+            "recall": 0.012165450121654502,
+            "f1-score": 0.0234192037470726,
+            "support": 411.0
+          },
+          "fish": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 420.0
+          },
+          "fresh_bread": {
+            "precision": 0.00851063829787234,
+            "recall": 0.014598540145985401,
+            "f1-score": 0.010752688172043012,
+            "support": 137.0
+          },
+          "fresh_dairy": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 143.0
+          },
+          "fresh_fruits": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 313.0
+          },
+          "fresh_vegetables": {
+            "precision": 0.023696682464454975,
+            "recall": 0.017361111111111112,
+            "f1-score": 0.02004008016032064,
+            "support": 288.0
+          },
+          "garlic": {
+            "precision": 0.0028089887640449437,
+            "recall": 0.01639344262295082,
+            "f1-score": 0.004796163069544364,
+            "support": 61.0
+          },
+          "ginger": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 45.0
+          },
+          "grapes": {
+            "precision": 0.14285714285714285,
+            "recall": 0.0016233766233766235,
+            "f1-score": 0.0032102728731942215,
+            "support": 616.0
+          },
+          "jalepeno": {
+            "precision": 0.0058823529411764705,
+            "recall": 0.05084745762711865,
+            "f1-score": 0.01054481546572935,
+            "support": 59.0
+          },
+          "kiwi": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "lemon": {
+            "precision": 0.006211180124223602,
+            "recall": 0.018518518518518517,
+            "f1-score": 0.009302325581395349,
+            "support": 54.0
+          },
+          "lettuce": {
+            "precision": 0.08,
+            "recall": 0.02074688796680498,
+            "f1-score": 0.032948929159802305,
+            "support": 482.0
+          },
+          "mango": {
+            "precision": 0.045454545454545456,
+            "recall": 0.016985138004246284,
+            "f1-score": 0.02472952086553323,
+            "support": 471.0
+          },
+          "milk": {
+            "precision": 0.11487758945386065,
+            "recall": 0.14987714987714987,
+            "f1-score": 0.1300639658848614,
+            "support": 407.0
+          },
+          "onion": {
+            "precision": 0.0018714909544603868,
+            "recall": 0.05357142857142857,
+            "f1-score": 0.003616636528028933,
+            "support": 56.0
+          },
+          "onions": {
+            "precision": 0.02564102564102564,
+            "recall": 0.0024449877750611247,
+            "f1-score": 0.004464285714285714,
+            "support": 409.0
+          },
+          "orange": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 463.0
+          },
+          "paprika": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 53.0
+          },
+          "pear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 57.0
+          },
+          "peas": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 64.0
+          },
+          "peppers": {
+            "precision": 0.3333333333333333,
+            "recall": 0.004975124378109453,
+            "f1-score": 0.00980392156862745,
+            "support": 402.0
+          },
+          "pineapple": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 65.0
+          },
+          "pomegranate": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 53.0
+          },
+          "potato": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 50.0
+          },
+          "raddish": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 53.0
+          },
+          "soy beans": {
+            "precision": 0.005847953216374269,
+            "recall": 0.015384615384615385,
+            "f1-score": 0.00847457627118644,
+            "support": 65.0
+          },
+          "spinach": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 62.0
+          },
+          "spoiled_bread": {
+            "precision": 0.034482758620689655,
+            "recall": 0.009900990099009901,
+            "f1-score": 0.015384615384615385,
+            "support": 202.0
+          },
+          "spoiled_dairy": {
+            "precision": 0.016556291390728478,
+            "recall": 0.02717391304347826,
+            "f1-score": 0.0205761316872428,
+            "support": 184.0
+          },
+          "spoiled_fruits": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 200.0
+          },
+          "spoiled_vegetables": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 324.0
+          },
+          "strawberry": {
+            "precision": 0.11428571428571428,
+            "recall": 0.01904761904761905,
+            "f1-score": 0.0326530612244898,
+            "support": 420.0
+          },
+          "sweetcorn": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 50.0
+          },
+          "sweetpotato": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 45.0
+          },
+          "tomato": {
+            "precision": 0.040875912408759124,
+            "recall": 0.058333333333333334,
+            "f1-score": 0.048068669527897,
+            "support": 480.0
+          },
+          "turnip": {
+            "precision": 0.007874015748031496,
+            "recall": 0.07936507936507936,
+            "f1-score": 0.014326647564469915,
+            "support": 63.0
+          },
+          "watermelon": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 56.0
+          },
+          "yogurt": {
+            "precision": 0.005390835579514825,
+            "recall": 0.009569377990430622,
+            "f1-score": 0.006896551724137931,
+            "support": 418.0
+          },
+          "accuracy": 0.018165526230042358,
+          "macro avg": {
+            "precision": 0.026155628697013402,
+            "recall": 0.016901522582933967,
+            "f1-score": 0.010445741536440943,
+            "support": 12276.0
+          },
+          "weighted avg": {
+            "precision": 0.049257035165711775,
+            "recall": 0.018165526230042358,
+            "f1-score": 0.016441414486013276,
+            "support": 12276.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 89.66434478759766,
+        "accuracy": 0.019719378081152827,
+        "precision_macro": 0.03249452620300593,
+        "recall_macro": 0.01530226428532532,
+        "f1_macro": 0.010611031335066672,
+        "precision_weighted": 0.0755782148936509,
+        "recall_weighted": 0.019719378081152827,
+        "f1_weighted": 0.01861081019634889,
+        "roc_auc_macro": 0.48171777464946747,
+        "classification_report": {
+          "apple": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 108.0
+          },
+          "banana": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 100.0
+          },
+          "beetroot": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "bell pepper": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13.0
+          },
+          "bread": {
+            "precision": 0.03007518796992481,
+            "recall": 0.044444444444444446,
+            "f1-score": 0.03587443946188341,
+            "support": 90.0
+          },
+          "butter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 87.0
+          },
+          "cabbage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "capsicum": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13.0
+          },
+          "carrot": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "carrots": {
+            "precision": 0.04195804195804196,
+            "recall": 0.06976744186046512,
+            "f1-score": 0.05240174672489083,
+            "support": 86.0
+          },
+          "cauliflower": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 11.0
+          },
+          "cheese": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 90.0
+          },
+          "chicken": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 90.0
+          },
+          "chilli pepper": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13.0
+          },
+          "corn": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "cucumber": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 103.0
+          },
+          "eggplant": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "eggs": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 88.0
+          },
+          "fish": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 90.0
+          },
+          "fresh_bread": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 30.0
+          },
+          "fresh_dairy": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 30.0
+          },
+          "fresh_fruits": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 67.0
+          },
+          "fresh_vegetables": {
+            "precision": 0.07692307692307693,
+            "recall": 0.04838709677419355,
+            "f1-score": 0.0594059405940594,
+            "support": 62.0
+          },
+          "garlic": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13.0
+          },
+          "ginger": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 10.0
+          },
+          "grapes": {
+            "precision": 1.0,
+            "recall": 0.007575757575757576,
+            "f1-score": 0.015037593984962405,
+            "support": 132.0
+          },
+          "jalepeno": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "kiwi": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13.0
+          },
+          "lemon": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 11.0
+          },
+          "lettuce": {
+            "precision": 0.2,
+            "recall": 0.04854368932038835,
+            "f1-score": 0.078125,
+            "support": 103.0
+          },
+          "mango": {
+            "precision": 0.06382978723404255,
+            "recall": 0.0297029702970297,
+            "f1-score": 0.04054054054054054,
+            "support": 101.0
+          },
+          "milk": {
+            "precision": 0.1440677966101695,
+            "recall": 0.19540229885057472,
+            "f1-score": 0.16585365853658537,
+            "support": 87.0
+          },
+          "onion": {
+            "precision": 0.005555555555555556,
+            "recall": 0.16666666666666666,
+            "f1-score": 0.010752688172043012,
+            "support": 12.0
+          },
+          "onions": {
+            "precision": 0.07692307692307693,
+            "recall": 0.011363636363636364,
+            "f1-score": 0.019801980198019802,
+            "support": 88.0
+          },
+          "orange": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 99.0
+          },
+          "paprika": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 11.0
+          },
+          "pear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "peas": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 14.0
+          },
+          "peppers": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 86.0
+          },
+          "pineapple": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 14.0
+          },
+          "pomegranate": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 11.0
+          },
+          "potato": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 11.0
+          },
+          "raddish": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "soy beans": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 14.0
+          },
+          "spinach": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 14.0
+          },
+          "spoiled_bread": {
+            "precision": 0.125,
+            "recall": 0.022727272727272728,
+            "f1-score": 0.038461538461538464,
+            "support": 44.0
+          },
+          "spoiled_dairy": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 40.0
+          },
+          "spoiled_fruits": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 43.0
+          },
+          "spoiled_vegetables": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 70.0
+          },
+          "strawberry": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 90.0
+          },
+          "sweetcorn": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 11.0
+          },
+          "sweetpotato": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 10.0
+          },
+          "tomato": {
+            "precision": 0.03389830508474576,
+            "recall": 0.05825242718446602,
+            "f1-score": 0.04285714285714286,
+            "support": 103.0
+          },
+          "turnip": {
+            "precision": 0.014705882352941176,
+            "recall": 0.14285714285714285,
+            "f1-score": 0.02666666666666667,
+            "support": 14.0
+          },
+          "watermelon": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "yogurt": {
+            "precision": 0.006756756756756757,
+            "recall": 0.011235955056179775,
+            "f1-score": 0.008438818565400843,
+            "support": 89.0
+          },
+          "accuracy": 0.019719378081152827,
+          "macro avg": {
+            "precision": 0.03249452620300593,
+            "recall": 0.01530226428532532,
+            "f1-score": 0.010611031335066672,
+            "support": 2637.0
+          },
+          "weighted avg": {
+            "precision": 0.0755782148936509,
+            "recall": 0.019719378081152827,
+            "f1-score": 0.01861081019634889,
+            "support": 2637.0
+          }
+        }
+      },
+      "test": {
+        "loss": 2.435541868209839,
+        "accuracy": 0.4558303886925795,
+        "precision_macro": 0.38443927786223997,
+        "recall_macro": 0.5179310724255736,
+        "f1_macro": 0.38041258914141685,
+        "precision_weighted": 0.5329285169095683,
+        "recall_weighted": 0.4558303886925795,
+        "f1_weighted": 0.43973653510549393,
+        "roc_auc_macro": null,
+        "classification_report": {
+          "apple": {
+            "precision": 0.6363636363636364,
+            "recall": 0.32407407407407407,
+            "f1-score": 0.4294478527607362,
+            "support": 108.0
+          },
+          "banana": {
+            "precision": 0.7692307692307693,
+            "recall": 0.8,
+            "f1-score": 0.7843137254901961,
+            "support": 100.0
+          },
+          "beetroot": {
+            "precision": 0.32,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.43243243243243246,
+            "support": 12.0
+          },
+          "bell pepper": {
+            "precision": 0.19047619047619047,
+            "recall": 0.6153846153846154,
+            "f1-score": 0.2909090909090909,
+            "support": 13.0
+          },
+          "bread": {
+            "precision": 0.6666666666666666,
+            "recall": 0.17777777777777778,
+            "f1-score": 0.2807017543859649,
+            "support": 90.0
+          },
+          "butter": {
+            "precision": 0.5660377358490566,
+            "recall": 0.6896551724137931,
+            "f1-score": 0.6217616580310881,
+            "support": 87.0
+          },
+          "cabbage": {
+            "precision": 0.35714285714285715,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.5,
+            "support": 12.0
+          },
+          "capsicum": {
+            "precision": 0.13333333333333333,
+            "recall": 0.15384615384615385,
+            "f1-score": 0.14285714285714285,
+            "support": 13.0
+          },
+          "carrot": {
+            "precision": 0.2558139534883721,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.4,
+            "support": 12.0
+          },
+          "carrots": {
+            "precision": 0.7735849056603774,
+            "recall": 0.47674418604651164,
+            "f1-score": 0.5899280575539568,
+            "support": 86.0
+          },
+          "cauliflower": {
+            "precision": 0.2916666666666667,
+            "recall": 0.6363636363636364,
+            "f1-score": 0.4,
+            "support": 11.0
+          },
+          "cheese": {
+            "precision": 0.3333333333333333,
+            "recall": 0.022222222222222223,
+            "f1-score": 0.041666666666666664,
+            "support": 90.0
+          },
+          "chicken": {
+            "precision": 0.5245901639344263,
+            "recall": 0.35555555555555557,
+            "f1-score": 0.423841059602649,
+            "support": 90.0
+          },
+          "chilli pepper": {
+            "precision": 0.4,
+            "recall": 0.46153846153846156,
+            "f1-score": 0.42857142857142855,
+            "support": 13.0
+          },
+          "corn": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "cucumber": {
+            "precision": 0.8181818181818182,
+            "recall": 0.6116504854368932,
+            "f1-score": 0.7,
+            "support": 103.0
+          },
+          "eggplant": {
+            "precision": 0.4444444444444444,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.38095238095238093,
+            "support": 12.0
+          },
+          "eggs": {
+            "precision": 0.8666666666666667,
+            "recall": 0.7386363636363636,
+            "f1-score": 0.7975460122699386,
+            "support": 88.0
+          },
+          "fish": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "fresh_bread": {
+            "precision": 0.2631578947368421,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.29411764705882354,
+            "support": 30.0
+          },
+          "fresh_dairy": {
+            "precision": 0.4090909090909091,
+            "recall": 0.3,
+            "f1-score": 0.34615384615384615,
+            "support": 30.0
+          },
+          "fresh_fruits": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 67.0
+          },
+          "fresh_vegetables": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 62.0
+          },
+          "garlic": {
+            "precision": 0.2564102564102564,
+            "recall": 0.7692307692307693,
+            "f1-score": 0.38461538461538464,
+            "support": 13.0
+          },
+          "ginger": {
+            "precision": 0.4117647058823529,
+            "recall": 0.7,
+            "f1-score": 0.5185185185185185,
+            "support": 10.0
+          },
+          "grapes": {
+            "precision": 0.8311688311688312,
+            "recall": 0.48484848484848486,
+            "f1-score": 0.6124401913875598,
+            "support": 132.0
+          },
+          "jalepeno": {
+            "precision": 0.32,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.43243243243243246,
+            "support": 12.0
+          },
+          "kiwi": {
+            "precision": 0.3157894736842105,
+            "recall": 0.9230769230769231,
+            "f1-score": 0.47058823529411764,
+            "support": 13.0
+          },
+          "lemon": {
+            "precision": 0.12195121951219512,
+            "recall": 0.45454545454545453,
+            "f1-score": 0.19230769230769232,
+            "support": 11.0
+          },
+          "lettuce": {
+            "precision": 0.6470588235294118,
+            "recall": 0.21359223300970873,
+            "f1-score": 0.32116788321167883,
+            "support": 103.0
+          },
+          "mango": {
+            "precision": 0.66,
+            "recall": 0.32673267326732675,
+            "f1-score": 0.4370860927152318,
+            "support": 101.0
+          },
+          "milk": {
+            "precision": 0.8378378378378378,
+            "recall": 0.7126436781609196,
+            "f1-score": 0.7701863354037267,
+            "support": 87.0
+          },
+          "onion": {
+            "precision": 0.1276595744680851,
+            "recall": 0.5,
+            "f1-score": 0.2033898305084746,
+            "support": 12.0
+          },
+          "onions": {
+            "precision": 0.5454545454545454,
+            "recall": 0.06818181818181818,
+            "f1-score": 0.12121212121212122,
+            "support": 88.0
+          },
+          "orange": {
+            "precision": 0.6428571428571429,
+            "recall": 0.8181818181818182,
+            "f1-score": 0.72,
+            "support": 99.0
+          },
+          "paprika": {
+            "precision": 0.2222222222222222,
+            "recall": 0.36363636363636365,
+            "f1-score": 0.27586206896551724,
+            "support": 11.0
+          },
+          "pear": {
+            "precision": 0.1375,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.2391304347826087,
+            "support": 12.0
+          },
+          "peas": {
+            "precision": 0.32432432432432434,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.47058823529411764,
+            "support": 14.0
+          },
+          "peppers": {
+            "precision": 0.4,
+            "recall": 0.11627906976744186,
+            "f1-score": 0.18018018018018017,
+            "support": 86.0
+          },
+          "pineapple": {
+            "precision": 0.43333333333333335,
+            "recall": 0.9285714285714286,
+            "f1-score": 0.5909090909090909,
+            "support": 14.0
+          },
+          "pomegranate": {
+            "precision": 0.17857142857142858,
+            "recall": 0.9090909090909091,
+            "f1-score": 0.29850746268656714,
+            "support": 11.0
+          },
+          "potato": {
+            "precision": 0.18604651162790697,
+            "recall": 0.7272727272727273,
+            "f1-score": 0.2962962962962963,
+            "support": 11.0
+          },
+          "raddish": {
+            "precision": 0.125,
+            "recall": 0.16666666666666666,
+            "f1-score": 0.14285714285714285,
+            "support": 12.0
+          },
+          "soy beans": {
+            "precision": 0.4,
+            "recall": 0.7142857142857143,
+            "f1-score": 0.5128205128205128,
+            "support": 14.0
+          },
+          "spinach": {
+            "precision": 0.10909090909090909,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.1935483870967742,
+            "support": 14.0
+          },
+          "spoiled_bread": {
+            "precision": 0.22580645161290322,
+            "recall": 0.7954545454545454,
+            "f1-score": 0.35175879396984927,
+            "support": 44.0
+          },
+          "spoiled_dairy": {
+            "precision": 0.1935483870967742,
+            "recall": 0.3,
+            "f1-score": 0.23529411764705882,
+            "support": 40.0
+          },
+          "spoiled_fruits": {
+            "precision": 0.5,
+            "recall": 0.23255813953488372,
+            "f1-score": 0.31746031746031744,
+            "support": 43.0
+          },
+          "spoiled_vegetables": {
+            "precision": 0.2631578947368421,
+            "recall": 0.07142857142857142,
+            "f1-score": 0.11235955056179775,
+            "support": 70.0
+          },
+          "strawberry": {
+            "precision": 0.74,
+            "recall": 0.8222222222222222,
+            "f1-score": 0.7789473684210526,
+            "support": 90.0
+          },
+          "sweetcorn": {
+            "precision": 0.4230769230769231,
+            "recall": 1.0,
+            "f1-score": 0.5945945945945946,
+            "support": 11.0
+          },
+          "sweetpotato": {
+            "precision": 0.16666666666666666,
+            "recall": 0.6,
+            "f1-score": 0.2608695652173913,
+            "support": 10.0
+          },
+          "tomato": {
+            "precision": 0.5970149253731343,
+            "recall": 0.3883495145631068,
+            "f1-score": 0.47058823529411764,
+            "support": 103.0
+          },
+          "turnip": {
+            "precision": 0.2857142857142857,
+            "recall": 0.5714285714285714,
+            "f1-score": 0.38095238095238093,
+            "support": 14.0
+          },
+          "watermelon": {
+            "precision": 0.42857142857142855,
+            "recall": 0.75,
+            "f1-score": 0.5454545454545454,
+            "support": 12.0
+          },
+          "yogurt": {
+            "precision": 0.45121951219512196,
+            "recall": 0.8314606741573034,
+            "f1-score": 0.5849802371541502,
+            "support": 89.0
+          },
+          "accuracy": 0.4558303886925795,
+          "macro avg": {
+            "precision": 0.38443927786223997,
+            "recall": 0.5179310724255736,
+            "f1-score": 0.38041258914141685,
+            "support": 2547.0
+          },
+          "weighted avg": {
+            "precision": 0.5329285169095683,
+            "recall": 0.4558303886925795,
+            "f1-score": 0.43973653510549393,
+            "support": 2547.0
+          }
+        }
+      }
+    }
+  },
+  "champion": {
+    "key": "mobilenet_v2",
+    "display_name": "MobileNetV2",
+    "selection_metric": "test macro-F1, then accuracy",
+    "test": {
+      "loss": 2.435541868209839,
+      "accuracy": 0.4558303886925795,
+      "precision_macro": 0.38443927786223997,
+      "recall_macro": 0.5179310724255736,
+      "f1_macro": 0.38041258914141685,
+      "precision_weighted": 0.5329285169095683,
+      "recall_weighted": 0.4558303886925795,
+      "f1_weighted": 0.43973653510549393,
+      "roc_auc_macro": null,
+      "classification_report": {
+        "apple": {
+          "precision": 0.6363636363636364,
+          "recall": 0.32407407407407407,
+          "f1-score": 0.4294478527607362,
+          "support": 108.0
+        },
+        "banana": {
+          "precision": 0.7692307692307693,
+          "recall": 0.8,
+          "f1-score": 0.7843137254901961,
+          "support": 100.0
+        },
+        "beetroot": {
+          "precision": 0.32,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.43243243243243246,
+          "support": 12.0
+        },
+        "bell pepper": {
+          "precision": 0.19047619047619047,
+          "recall": 0.6153846153846154,
+          "f1-score": 0.2909090909090909,
+          "support": 13.0
+        },
+        "bread": {
+          "precision": 0.6666666666666666,
+          "recall": 0.17777777777777778,
+          "f1-score": 0.2807017543859649,
+          "support": 90.0
+        },
+        "butter": {
+          "precision": 0.5660377358490566,
+          "recall": 0.6896551724137931,
+          "f1-score": 0.6217616580310881,
+          "support": 87.0
+        },
+        "cabbage": {
+          "precision": 0.35714285714285715,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.5,
+          "support": 12.0
+        },
+        "capsicum": {
+          "precision": 0.13333333333333333,
+          "recall": 0.15384615384615385,
+          "f1-score": 0.14285714285714285,
+          "support": 13.0
+        },
+        "carrot": {
+          "precision": 0.2558139534883721,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.4,
+          "support": 12.0
+        },
+        "carrots": {
+          "precision": 0.7735849056603774,
+          "recall": 0.47674418604651164,
+          "f1-score": 0.5899280575539568,
+          "support": 86.0
+        },
+        "cauliflower": {
+          "precision": 0.2916666666666667,
+          "recall": 0.6363636363636364,
+          "f1-score": 0.4,
+          "support": 11.0
+        },
+        "cheese": {
+          "precision": 0.3333333333333333,
+          "recall": 0.022222222222222223,
+          "f1-score": 0.041666666666666664,
+          "support": 90.0
+        },
+        "chicken": {
+          "precision": 0.5245901639344263,
+          "recall": 0.35555555555555557,
+          "f1-score": 0.423841059602649,
+          "support": 90.0
+        },
+        "chilli pepper": {
+          "precision": 0.4,
+          "recall": 0.46153846153846156,
+          "f1-score": 0.42857142857142855,
+          "support": 13.0
+        },
+        "corn": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 12.0
+        },
+        "cucumber": {
+          "precision": 0.8181818181818182,
+          "recall": 0.6116504854368932,
+          "f1-score": 0.7,
+          "support": 103.0
+        },
+        "eggplant": {
+          "precision": 0.4444444444444444,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.38095238095238093,
+          "support": 12.0
+        },
+        "eggs": {
+          "precision": 0.8666666666666667,
+          "recall": 0.7386363636363636,
+          "f1-score": 0.7975460122699386,
+          "support": 88.0
+        },
+        "fish": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "fresh_bread": {
+          "precision": 0.2631578947368421,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.29411764705882354,
+          "support": 30.0
+        },
+        "fresh_dairy": {
+          "precision": 0.4090909090909091,
+          "recall": 0.3,
+          "f1-score": 0.34615384615384615,
+          "support": 30.0
+        },
+        "fresh_fruits": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 67.0
+        },
+        "fresh_vegetables": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 62.0
+        },
+        "garlic": {
+          "precision": 0.2564102564102564,
+          "recall": 0.7692307692307693,
+          "f1-score": 0.38461538461538464,
+          "support": 13.0
+        },
+        "ginger": {
+          "precision": 0.4117647058823529,
+          "recall": 0.7,
+          "f1-score": 0.5185185185185185,
+          "support": 10.0
+        },
+        "grapes": {
+          "precision": 0.8311688311688312,
+          "recall": 0.48484848484848486,
+          "f1-score": 0.6124401913875598,
+          "support": 132.0
+        },
+        "jalepeno": {
+          "precision": 0.32,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.43243243243243246,
+          "support": 12.0
+        },
+        "kiwi": {
+          "precision": 0.3157894736842105,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.47058823529411764,
+          "support": 13.0
+        },
+        "lemon": {
+          "precision": 0.12195121951219512,
+          "recall": 0.45454545454545453,
+          "f1-score": 0.19230769230769232,
+          "support": 11.0
+        },
+        "lettuce": {
+          "precision": 0.6470588235294118,
+          "recall": 0.21359223300970873,
+          "f1-score": 0.32116788321167883,
+          "support": 103.0
+        },
+        "mango": {
+          "precision": 0.66,
+          "recall": 0.32673267326732675,
+          "f1-score": 0.4370860927152318,
+          "support": 101.0
+        },
+        "milk": {
+          "precision": 0.8378378378378378,
+          "recall": 0.7126436781609196,
+          "f1-score": 0.7701863354037267,
+          "support": 87.0
+        },
+        "onion": {
+          "precision": 0.1276595744680851,
+          "recall": 0.5,
+          "f1-score": 0.2033898305084746,
+          "support": 12.0
+        },
+        "onions": {
+          "precision": 0.5454545454545454,
+          "recall": 0.06818181818181818,
+          "f1-score": 0.12121212121212122,
+          "support": 88.0
+        },
+        "orange": {
+          "precision": 0.6428571428571429,
+          "recall": 0.8181818181818182,
+          "f1-score": 0.72,
+          "support": 99.0
+        },
+        "paprika": {
+          "precision": 0.2222222222222222,
+          "recall": 0.36363636363636365,
+          "f1-score": 0.27586206896551724,
+          "support": 11.0
+        },
+        "pear": {
+          "precision": 0.1375,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.2391304347826087,
+          "support": 12.0
+        },
+        "peas": {
+          "precision": 0.32432432432432434,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.47058823529411764,
+          "support": 14.0
+        },
+        "peppers": {
+          "precision": 0.4,
+          "recall": 0.11627906976744186,
+          "f1-score": 0.18018018018018017,
+          "support": 86.0
+        },
+        "pineapple": {
+          "precision": 0.43333333333333335,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.5909090909090909,
+          "support": 14.0
+        },
+        "pomegranate": {
+          "precision": 0.17857142857142858,
+          "recall": 0.9090909090909091,
+          "f1-score": 0.29850746268656714,
+          "support": 11.0
+        },
+        "potato": {
+          "precision": 0.18604651162790697,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.2962962962962963,
+          "support": 11.0
+        },
+        "raddish": {
+          "precision": 0.125,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.14285714285714285,
+          "support": 12.0
+        },
+        "soy beans": {
+          "precision": 0.4,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.5128205128205128,
+          "support": 14.0
+        },
+        "spinach": {
+          "precision": 0.10909090909090909,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.1935483870967742,
+          "support": 14.0
+        },
+        "spoiled_bread": {
+          "precision": 0.22580645161290322,
+          "recall": 0.7954545454545454,
+          "f1-score": 0.35175879396984927,
+          "support": 44.0
+        },
+        "spoiled_dairy": {
+          "precision": 0.1935483870967742,
+          "recall": 0.3,
+          "f1-score": 0.23529411764705882,
+          "support": 40.0
+        },
+        "spoiled_fruits": {
+          "precision": 0.5,
+          "recall": 0.23255813953488372,
+          "f1-score": 0.31746031746031744,
+          "support": 43.0
+        },
+        "spoiled_vegetables": {
+          "precision": 0.2631578947368421,
+          "recall": 0.07142857142857142,
+          "f1-score": 0.11235955056179775,
+          "support": 70.0
+        },
+        "strawberry": {
+          "precision": 0.74,
+          "recall": 0.8222222222222222,
+          "f1-score": 0.7789473684210526,
+          "support": 90.0
+        },
+        "sweetcorn": {
+          "precision": 0.4230769230769231,
+          "recall": 1.0,
+          "f1-score": 0.5945945945945946,
+          "support": 11.0
+        },
+        "sweetpotato": {
+          "precision": 0.16666666666666666,
+          "recall": 0.6,
+          "f1-score": 0.2608695652173913,
+          "support": 10.0
+        },
+        "tomato": {
+          "precision": 0.5970149253731343,
+          "recall": 0.3883495145631068,
+          "f1-score": 0.47058823529411764,
+          "support": 103.0
+        },
+        "turnip": {
+          "precision": 0.2857142857142857,
+          "recall": 0.5714285714285714,
+          "f1-score": 0.38095238095238093,
+          "support": 14.0
+        },
+        "watermelon": {
+          "precision": 0.42857142857142855,
+          "recall": 0.75,
+          "f1-score": 0.5454545454545454,
+          "support": 12.0
+        },
+        "yogurt": {
+          "precision": 0.45121951219512196,
+          "recall": 0.8314606741573034,
+          "f1-score": 0.5849802371541502,
+          "support": 89.0
+        },
+        "accuracy": 0.4558303886925795,
+        "macro avg": {
+          "precision": 0.38443927786223997,
+          "recall": 0.5179310724255736,
+          "f1-score": 0.38041258914141685,
+          "support": 2547.0
+        },
+        "weighted avg": {
+          "precision": 0.5329285169095683,
+          "recall": 0.4558303886925795,
+          "f1-score": 0.43973653510549393,
+          "support": 2547.0
+        }
+      }
+    },
+    "per_class_roc_auc": {
+      "apple": 0.444546958979541,
+      "banana": 0.40632242806464336,
+      "beetroot": 0.34653968253968254,
+      "bell pepper": 0.31953564727954975,
+      "bread": 0.4886009684596257,
+      "butter": 0.3197520847419428,
+      "cabbage": 0.39212698412698416,
+      "capsicum": 0.4454444183864916,
+      "carrot": 0.456031746031746,
+      "carrots": 0.5683931517963772,
+      "cauliflower": 0.500969327702001,
+      "cheese": 0.5902194302665446,
+      "chicken": 0.5249487414387297,
+      "chilli pepper": 0.5115501876172608,
+      "corn": 0.3160952380952381,
+      "cucumber": 0.4455751296924927,
+      "eggplant": 0.4296507936507936,
+      "eggs": 0.5749536360069903,
+      "fish": 0.45485756663612964,
+      "fresh_bread": 0.3568853087840429,
+      "fresh_dairy": 0.5266781741465285,
+      "fresh_fruits": 0.5220396074104188,
+      "fresh_vegetables": 0.503946132164109,
+      "garlic": 0.4068949343339587,
+      "ginger": 0.6187666539779216,
+      "grapes": 0.4847486844492832,
+      "jalepeno": 0.6235555555555555,
+      "kiwi": 0.24970684803001875,
+      "lemon": 0.4941840337879942,
+      "lettuce": 0.6223898667443161,
+      "mango": 0.4528629321922729,
+      "milk": 0.6842979490646833,
+      "onion": 0.2081904761904762,
+      "onions": 0.5128882984414564,
+      "orange": 0.3634950768520509,
+      "paprika": 0.527054628539777,
+      "pear": 0.308952380952381,
+      "peas": 0.44085289472250966,
+      "peppers": 0.5459919958429434,
+      "pineapple": 0.6016148357932574,
+      "pomegranate": 0.42854670082392854,
+      "potato": 0.7072803434189573,
+      "raddish": 0.44684126984126976,
+      "soy beans": 0.5139970589837155,
+      "spinach": 0.5659686291596318,
+      "spoiled_bread": 0.6406759457280089,
+      "spoiled_dairy": 0.4535666153253754,
+      "spoiled_fruits": 0.47504975704219043,
+      "spoiled_vegetables": 0.453636818965997,
+      "strawberry": 0.6009510099027178,
+      "sweetcorn": 0.34314200650834314,
+      "sweetpotato": 0.55599543205177,
+      "tomato": 0.5394000812254311,
+      "turnip": 0.5126082457382496,
+      "watermelon": 0.3546190476190476,
+      "yogurt": 0.4013899423209214,
+      "macro_average": 0.47474607668114777
+    }
+  },
+  "artifacts": {
+    "model_comparison": "/results/model_comparison.png",
+    "training_history": "/results/training_history.png",
+    "confusion_matrix": "/results/confusion_matrix.png",
+    "roc_auc_curves": "/results/roc_auc_curves.png",
+    "benchmark_report": "/results/benchmark_report.json",
+    "model_comparison_csv": "/results/model_comparison.csv",
+    "confusion_matrix_csv": "/results/confusion_matrix.csv",
+    "per_class_metrics_csv": "/results/per_class_metrics.csv",
+    "champion_model": "/models/champion_model.keras",
+    "class_names": "/models/class_names.json",
+    "champion_metadata": "/models/champion_metadata.json"
+  }
+}

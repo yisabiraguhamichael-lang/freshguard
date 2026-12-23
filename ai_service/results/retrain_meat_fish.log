@@ -1,0 +1,48 @@
+﻿Smart Food Storage - AI benchmark
+  TensorFlow: 2.16.1
+  devices: ['CPU']
+  smoke mode: False
+
+Dataset
+  root: C:\Users\Mark\Desktop\full project\ai_service\.dataset_training_compatible\train
+  layout: unsplit
+  classes: 57
+  valid images: 17586
+  corrupt skipped: 0
+  duplicates skipped: 12
+  train: 12302
+  validation: 2642
+  test: 2642
+[MODEL] Loaded cached weights from C:\Users\Mark\.keras\models\mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5 (no download).
+[mobilenet_v2] balanced class weights: min=0.35 max=8.30
+
+[mobilenet_v2] training 2,605,689 parameters (12302 train images).
+python.exe : C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: 
+UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The 
+Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+At line:2 char:620
++ ... _LEVEL='2'; & $py train.py --models mobilenet_v2 --dataset-dir '.data ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Mark\....buffer_size)`).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/3
+C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:164: 
+UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate 
+at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+
+Epoch 1: val_accuracy improved from None to 0.02574, saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+
+Epoch 1: finished saving model to C:\Users\Mark\Desktop\full project\ai_service\models\.candidates\mobilenet_v2.keras
+12302/12302 - 542s - 44ms/step - accuracy: 0.0072 - loss: 3.9915 - val_accuracy: 0.0257 - val_loss: 86.5444 - learning_rate: 0.0010
+Epoch 2/3
+
+Epoch 2: val_accuracy did not improve from 0.02574
+12302/12302 - 487s - 40ms/step - accuracy: 0.0051 - loss: 4.0243 - val_accuracy: 0.0250 - val_loss: 86.3917 - learning_rate: 0.0010
+Epoch 3/3
+
+Epoch 3: val_accuracy did not improve from 0.02574
+12302/12302 - 469s - 38ms/step - accuracy: 0.0076 - loss: 4.0282 - val_accuracy: 0.0250 - val_loss: 85.8365 - learning_rate: 0.0010
+Restoring model weights from the end of the best epoch: 1.

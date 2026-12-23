@@ -1,0 +1,30 @@
+﻿Smart Food Storage - AI benchmark
+  TensorFlow: 2.16.1
+  devices: ['CPU']
+  smoke mode: False
+
+Dataset
+  root: C:\Users\Mark\Desktop\full project\ai_service\.dataset_training_compatible\train
+  layout: unsplit
+  classes: 56
+  valid images: 17550
+  corrupt skipped: 0
+  duplicates skipped: 10
+  train: 12276
+  validation: 2637
+  test: 2637
+[MODEL] Loaded cached weights from C:\Users\Mark\.keras\models\mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5 (no download).
+[mobilenet_v2] balanced class weights: min=0.36 max=4.87
+
+[mobilenet_v2] training 2,605,432 parameters (12276 train images).
+python.exe : C:\Users\Mark\.virtualenvs\ai_service-m7HO-kvj\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: 
+UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The 
+Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+At line:2 char:449
++ ... lyContinue; & $py train.py --models mobilenet_v2 --dataset-dir .datas ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Mark\....buffer_size)`).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10

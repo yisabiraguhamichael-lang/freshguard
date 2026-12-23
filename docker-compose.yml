@@ -1,0 +1,117 @@
+# FreshGuard one-command stack (reference configuration).
+#
+# Status: authored and reviewed, but NOT executed in the development workspace
+# because Docker is not installed on that host. Treat it as an unverified
+# deployment template and run `docker compose config` before `up`.
+#
+# No .env file is used. Provide secrets in the shell, for example in cmd.exe:
+#   set DJANGO_SECRET_KEY=replace-with-a-long-random-value
+#   set POSTGRES_PASSWORD=replace-with-a-strong-database-password
+#   docker compose up --build -d
+#
+# The frontend is the only public entrypoint (http://localhost:8080). Nginx
+# inside the frontend image proxies /api/, /admin/, /static/ to Django and
+# /health, /metrics, /predict, /results/ to FastAPI, so the dashboard is
+# same-origin and no CORS configuration is needed in the browser.
+
+name: freshguard
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-smart_fridge}
+      POSTGRES_USER: ${POSTGRES_USER:-smart_fridge}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in your shell before starting the stack}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    networks:
+      - freshguard
+
+  backend:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DJANGO_DEBUG: "false"
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Set DJANGO_SECRET_KEY in your shell before starting the stack}
+      DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1,backend}
+      DJANGO_LOG_LEVEL: ${DJANGO_LOG_LEVEL:-INFO}
+      # The bundled Nginx terminates HTTP on :8080. When you add TLS, set these
+      # three switches to "true" (and keep DJANGO_SECURE_SSL_REDIRECT=true).
+      DJANGO_SECURE_SSL_REDIRECT: "false"
+      DJANGO_SESSION_COOKIE_SECURE: "false"
+      DJANGO_CSRF_COOKIE_SECURE: "false"
+      CSRF_TRUSTED_ORIGINS: ${CSRF_TRUSTED_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}
+      DB_ENGINE: postgres
+      POSTGRES_DB: ${POSTGRES_DB:-smart_fridge}
+      POSTGRES_USER: ${POSTGRES_USER:-smart_fridge}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in your shell before starting the stack}
+      POSTGRES_HOST: db
+      POSTGRES_PORT: "5432"
+      JWT_ACCESS_MINUTES: ${JWT_ACCESS_MINUTES:-60}
+      JWT_REFRESH_DAYS: ${JWT_REFRESH_DAYS:-1}
+    volumes:
+      # collectstatic writes here; the frontend Nginx serves the same volume at /static.
+      - backend_static:/app/staticfiles
+    ports:
+      # Loopback only: the public surface is the frontend on :8080.
+      - "127.0.0.1:8000:8000"
+    networks:
+      - freshguard
+
+  ai:
+    build:
+      context: ./ai_service
+    restart: unless-stopped
+    environment:
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      # Keep TensorFlow inside the budget of a small CPU-only host.
+      TF_ENABLE_ONEDNN_OPTS: "0"
+      TF_NUM_INTRAOP_THREADS: "1"
+      TF_NUM_INTEROP_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    ports:
+      # Loopback only. Remove entirely when the frontend proxy is the only entrypoint.
+      - "127.0.0.1:8001:8001"
+    networks:
+      - freshguard
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Empty means "same origin": the dashboard calls /api/... and /health.
+        VITE_API_BASE_URL: ""
+        VITE_AI_BASE_URL: ""
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+      ai:
+        condition: service_healthy
+    volumes:
+      - backend_static:/static:ro
+    ports:
+      - "8080:80"
+    networks:
+      - freshguard
+
+volumes:
+  postgres_data:
+  backend_static:
+
+networks:
+  freshguard:
+    driver: bridge

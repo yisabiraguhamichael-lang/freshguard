@@ -1,0 +1,53 @@
+# FreshGuard Django API (systemd).
+#
+# Install:
+#   sudo useradd --system --home /opt/freshguard --shell /usr/sbin/nologin freshguard
+#   sudo mkdir -p /opt/freshguard && sudo chown freshguard:freshguard /opt/freshguard
+#   # copy the repository to /opt/freshguard, create backend/.venv, run migrate
+#   sudo cp deploy/systemd/freshguard-backend.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now freshguard-backend
+#
+# Edit DJANGO_SECRET_KEY, DJANGO_ALLOWED_HOSTS and the database variables before
+# enabling. No .env file is used: configuration lives in these Environment lines.
+
+[Unit]
+Description=FreshGuard Django API
+Documentation=file:///opt/freshguard/docs/DEPLOYMENT.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=freshguard
+Group=freshguard
+WorkingDirectory=/opt/freshguard/backend
+Environment=DJANGO_DEBUG=false
+Environment=DJANGO_SECRET_KEY=CHANGE-ME-TO-A-LONG-RANDOM-VALUE
+Environment=DJANGO_ALLOWED_HOSTS=freshguard.example.com
+Environment=DJANGO_LOG_LEVEL=INFO
+Environment=DB_ENGINE=sqlite
+Environment=DJANGO_SECURE_SSL_REDIRECT=false
+Environment=DJANGO_SESSION_COOKIE_SECURE=true
+Environment=DJANGO_CSRF_COOKIE_SECURE=true
+Environment=DJANGO_HSTS_SECONDS=31536000
+ExecStart=/opt/freshguard/backend/.venv/bin/gunicorn config.wsgi:application \
+    --bind 127.0.0.1:8000 \
+    --workers 3 \
+    --timeout 120 \
+    --access-logfile - \
+    --error-logfile -
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/freshguard/backend
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

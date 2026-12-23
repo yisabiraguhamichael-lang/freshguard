@@ -1,0 +1,54 @@
+# FreshGuard single-host reverse proxy (Caddy 2).
+#
+# Status: reference configuration. Caddy performs the same job as the Nginx
+# example and was not executed on the Windows development machine.
+#
+# Layout assumed:
+#   /var/www/freshguard/dist             React production build
+#   /opt/freshguard/backend/staticfiles  Django collectstatic output
+#   Django API on 127.0.0.1:8000
+#   FastAPI on 127.0.0.1:8001
+#
+# Run in the foreground:
+#   caddy run --config deploy/caddy/Caddyfile
+#
+# Automatic HTTPS: replace ":8080" with your DNS name, for example
+#   freshguard.example.com {
+# and make sure ports 80 and 443 reach this host. Caddy obtains and renews the
+# certificate itself. The proxy blocks below do not need to change.
+
+:8080 {
+    encode gzip
+
+    root * /var/www/freshguard/dist
+
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy strict-origin-when-cross-origin
+        Permissions-Policy "camera=(), microphone=(), geolocation=()"
+        -Server
+    }
+
+    @backend path /api/* /admin/*
+    handle @backend {
+        reverse_proxy 127.0.0.1:8000
+    }
+
+    # Django static files are served from disk, not by gunicorn.
+    handle_path /static/* {
+        root * /opt/freshguard/backend/staticfiles
+        file_server
+    }
+
+    @ai path /health /metrics /predict /results/*
+    handle @ai {
+        reverse_proxy 127.0.0.1:8001
+    }
+
+    @assets path /assets/*
+    header @assets Cache-Control "public, max-age=31536000, immutable"
+
+    try_files {path} /index.html
+    file_server
+}
