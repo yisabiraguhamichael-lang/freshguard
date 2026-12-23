@@ -11,6 +11,7 @@ Key environment variables
 DJANGO_SECRET_KEY        Production signing secret.
 DJANGO_DEBUG             "true" for local development, "false" in production.
 DJANGO_ALLOWED_HOSTS     Comma-separated hostnames.
+DATABASE_URL             PostgreSQL connection string (Render sets this).
 DB_ENGINE                "sqlite" (default) or "postgres" for PostgreSQL.
 POSTGRES_DB/_USER/_PASSWORD/_HOST/_PORT
 CORS_ALLOWED_ORIGINS     Comma-separated frontend origins.
@@ -58,7 +59,15 @@ DEBUG = env_bool("DJANGO_DEBUG", True)
 
 ALLOWED_HOSTS = env_list(
     "DJANGO_ALLOWED_HOSTS",
-    ["localhost", "127.0.0.1", "0.0.0.0", "backend", "192.168.218.97", "*"],
+    [
+        "localhost",
+        "127.0.0.1",
+        "0.0.0.0",
+        "backend",
+        "192.168.218.97",
+        ".onrender.com",
+        "*",
+    ],
 )
 
 INSTALLED_APPS = [
@@ -79,6 +88,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",  # serves static files in production
     "corsheaders.middleware.CorsMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
@@ -109,33 +119,46 @@ WSGI_APPLICATION = "config.wsgi.application"
 ASGI_APPLICATION = "config.asgi.application"
 
 # ---------------------------------------------------------------------------
-# Database: PostgreSQL is the default on this host; SQLite is an explicit fallback.
-# The local PostgreSQL service listens on 5433 because 5432 was already bound.
-# Override any of these values with environment variables (Docker sets its own).
+# Database:
+#  - If DATABASE_URL is set (Render does this) → use it (PostgreSQL on Render).
+#  - Else if DB_ENGINE=postgres → use POSTGRES_* env vars.
+#  - Else → SQLite (local Windows development).
 # ---------------------------------------------------------------------------
-DB_ENGINE = os.getenv("DB_ENGINE", "sqlite").strip().lower()
+DATABASE_URL = os.getenv("DATABASE_URL")
 
-if DB_ENGINE in {"postgres", "postgresql"}:
+if DATABASE_URL:
+    import dj_database_url
+
     DATABASES = {
-        "default": {
-            "ENGINE": "django.db.backends.postgresql",
-            "NAME": os.getenv("POSTGRES_DB", "smart_fridge"),
-            "USER": os.getenv("POSTGRES_USER", "smart_fridge"),
-            "PASSWORD": os.getenv("POSTGRES_PASSWORD", "Michel@12"),
-            "HOST": os.getenv("POSTGRES_HOST", "127.0.0.1"),
-            "PORT": os.getenv("POSTGRES_PORT", "5433"),
-            "CONN_MAX_AGE": env_int("POSTGRES_CONN_MAX_AGE", 60),
-            "OPTIONS": {"connect_timeout": env_int("POSTGRES_CONNECT_TIMEOUT", 10)},
-        }
+        "default": dj_database_url.parse(
+            DATABASE_URL,
+            conn_max_age=600,
+            conn_health_checks=True,
+        )
     }
 else:
-    DATABASES = {
-        "default": {
-            "ENGINE": "django.db.backends.sqlite3",
-            "NAME": BASE_DIR / "db.sqlite3",
-            "OPTIONS": {"timeout": 20},
+    DB_ENGINE = os.getenv("DB_ENGINE", "sqlite").strip().lower()
+    if DB_ENGINE in {"postgres", "postgresql"}:
+        DATABASES = {
+            "default": {
+                "ENGINE": "django.db.backends.postgresql",
+                "NAME": os.getenv("POSTGRES_DB", "smart_fridge"),
+                "USER": os.getenv("POSTGRES_USER", "smart_fridge"),
+                "PASSWORD": os.getenv("POSTGRES_PASSWORD", "Michel@12"),
+                "HOST": os.getenv("POSTGRES_HOST", "127.0.0.1"),
+                "PORT": os.getenv("POSTGRES_PORT", "5433"),
+                "CONN_MAX_AGE": env_int("POSTGRES_CONN_MAX_AGE", 60),
+                "OPTIONS": {"connect_timeout": env_int("POSTGRES_CONNECT_TIMEOUT", 10)},
+            }
         }
-    }
+    else:
+        DATABASES = {
+            "default": {
+                "ENGINE": "django.db.backends.sqlite3",
+                "NAME": BASE_DIR / "db.sqlite3",
+                "OPTIONS": {"timeout": 20},
+            }
+        }
 
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
@@ -153,6 +176,7 @@ USE_TZ = True
 
 STATIC_URL = "static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
+STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
 MEDIA_URL = "media/"
 MEDIA_ROOT = BASE_DIR / "media"
 
